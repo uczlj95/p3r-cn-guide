@@ -48,8 +48,12 @@ npm ci && npm run build && npm start
 
 工程结构参考了 [GTA 6 中文攻略站](https://github.com/Jack-Cherish/dsi/tree/main/gta6-cn-guide)（仓库 [Jack-Cherish/dsi](https://github.com/Jack-Cherish/dsi)）：一键启动脚本、`src/` 构建打包、hash 路由、本地 SQLite 进度这套做法都沿用它。攻略内容与数据为本站独立整理，与该项目无关。
 
-## 说明
+## 授权
 
-非官方玩家攻略，与 Atlus / SEGA 无关，游戏画面与商标归其所有。
+- **代码**：`build.mjs`、`server.mjs`、`start-local.mjs`、`tools/` 及 `src/*.js` 中的逻辑部分采用 [MIT](LICENSE)，可自由使用、修改、分发，保留版权声明即可。
+- **攻略内容与数据**：`src/` 下的日程、社群、委托、面具、暗影等数据采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh)，转载需署名并注明来源链接，不得用于商业用途。
+- **游戏素材**：`src/hero-banner.jpg`、`src/cover-sheet.jpg` 等画面、立绘与商标版权归 Atlus / SEGA 所有，不在上述授权范围内。
 
-代码随便用；攻略数据转载注明出处，别拿去商用。
+## 声明
+
+本站为非官方玩家攻略，与 Atlus / SEGA 无隶属关系，未获其授权或背书。攻略内容由玩家整理，具体数值与文本请以游戏内为准。
