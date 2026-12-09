@@ -268,6 +268,25 @@ WHERE excluded.stamp > progress_marks.stamp
 
 开发工具里会联网的只有 `tools/refresh-video-snapshot.mjs`（手动采集 B 站快照，9s 超时），不参与运行；`tools/transcribe-video.mjs` 走本机 ffmpeg / Whisper，不需要网络。
 
+### 8.5 手工更新快照
+
+两个快照文件同时承担「离线兜底」与「首屏数据」，更新后必须重新构建，因为 `src/` 会在构建时打进产物：
+
+```sh
+node tools/refresh-video-snapshot.mjs   # 写 src/video-feed.json
+node tools/refresh-feed-snapshot.mjs    # 写 src/feed.json
+npm run build                           # 不重建则页面仍是旧快照
+```
+
+重启服务后生效，`fetchedAt` 会变成本次采集时间。
+
+两个脚本的共同约束：**采不到就退出，不改文件**。视频脚本在 `byBvid` 为空时抛错；快讯脚本在全部来源失败时以退出码 1 结束。原因是 `getFeed()` 失败时会用现有快照补齐，直接写入会把 12 条缩成 8 条并把时间戳改掉，等于用一次失败的采集覆盖掉可用数据。
+
+前置条件：
+
+- 视频快照依赖 `api.bilibili.com`，需要带 UA 与 Referer，风控时返回 HTML（解析报错即触发保护）；
+- 快讯快照依赖 Google News RSS，国内网络通常不可达，需要能访问 Google 的环境，否则工具会直接拒绝写入。
+
 ---
 
 ## 9. 样式方法
