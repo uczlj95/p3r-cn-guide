@@ -1,0 +1,213 @@
+orpheus|Agi,Dia,Bash,Tarunda,Cadenza
+slime|Bash,Evil Touch,Raging Tiger,Mudo,Fire Break,Survive Light
+arsene|Eiga,Fatal End,Dark Driver,Evil Smile,Vacuum Slash,Maeiga,Survival Trick
+legion|Assault Dive,Pulinpa,Rebellion,Null Distress,Sexy Dance,Confuse Boost,Resist Pierce
+black-frost|Maeiga,Bufula,Matarukaja,Agidyne,Dark Boost,Bufudyne,Fast Heal,Resist Light,King and I
+ose|Blade of Fury,Matarunda,Multi-Target Boost,Deathbound,Null Rage,Life Aid,Tempest Slash
+izanagi|Cross Slash,Ziodyne,Marakukaja,Matarukaja,Blade of Fury,Evade Slash,Soul Shift
+decarabia|Megido,Tetrakarn,Invigorate 2,Agidyne,Fast Heal,Megidola,Null Slash,Best Friends
+loki|Agidyne,Bufudyne,Ziodyne,Garudyne,Megidola,Single-Target Boost,Soul Shift,Spell Master,Trickster
+susano-o|Brave Blade,Vorpal Blade,Charge,Auto Mataru,High Counter,Slash Amp,Repel Light,Trickster
+satanael|Sinful Shell,Maeigaon,Survival Trick,Primal Force,Life Aid,Heat Riser,Almighty Boost
+orpheus-telos|Victory Cry
+hermes|ABSENT
+trismegistus|ABSENT
+nekomata|Agi,Rakunda,Power Slash,Resist Distress,Marin Karin,Maragi
+jack-frost|Bufu,Pulinpa,Mabufu,Sonic Punch,Freeze Boost,Ice Boost,Jack Brothers
+jack-o-lantern|Agi,Maragi,Provoke,Rage Boost,Dodge Ice,Agilao,Jack Brothers
+hua-po|Maragi,Baisudi,Rakunda,Agilao,Resist Freeze,Fire Boost
+zorro|Magaru,Media,Wind Driver,Garula,Recarm,Divine Grace,Magarula
+sati|Agilao,Maragi,Media,Baisudi,Maragion,Anti-Fire Master,Evade Ice
+orobas|Magarula,Torrent Shot,Wind Break,Wind Boost,Masukukaja,Resist Ice,Survival Trick
+mercurius|Vacuum Wave,Mediarama,Masukunda,Samarecarm,Garudyne,Anti-Electric Master,Salvation
+rangda|Myriad Arrows,Matarunda,Counterstrike,Agidyne,High Counter,Maeiga,Evade Ice
+surt|Agidyne,Deathbound,Auto Tarukaja,Maragidyne,Marakunda,Inferno,Fire Amp
+futsunushi|Vorpal Blade,Bloody Charge,Apt Pupil,Matarukaja,Sharp Student,Brave Blade,Unshaken Will
+apsaras|Bufu,Baisudi,Sukunda,Patra,Resist Freeze,Cadenza
+unicorn|Kouha,Dia,Hama,Patra,Auto Rakukaja,Resist Rage
+lucia|ABSENT
+juno|ABSENT
+high-pixie|Arrow Rain,Mabufu,Media,Bufula,Tarukaja,Dodge Wind
+johanna|Herculean Strike,Diarama,Strike Driver,Marakukaja,Dekunda,Megido,Gigantic Fist
+sarasvati|Diarama,Mabaisudi,Bufula,Dodge Elec,Anti-Wind Master,Mediarama,Masukukaja
+ganga|Tentarafoo,Confuse Boost,Media,Neuro Slash,Bufula,Diarama,Endure Dark
+parvati|Mabufula,Diarama,Mabaisudi,Amrita Drop,Mediarama,Divine Grace,Bufudyne
+anat|Cosmic Flare,Neuro Slash,Diarahan,Auto Maraku,Samarecarm,Mediarahan,Enduring Soul
+kikuri-hime|Bufudyne,Mabufula,Mediarama,Amrita Shower,Marakukaja,Samarecarm,Mediarahan
+scathach|Mabufudyne,Magarudyne,Myriad Arrows,Auto Masuku,Freeze Boost,Invigorate 3,Auto Mataru
+penthesilea|ABSENT
+artemisia|ABSENT
+leanan-sidhe|Media,Diarama,Patra,Spirit Drain,Me Patra,Marin Karin,Null Charm
+yakshini|Sexy Dance,Fatal End,Blade of Fury,Charm Boost,Multi-Target Boost,Deathbound
+milady|Torrent Shot,Amrita Drop,Pierce Driver,Fast Heal,Tentarafoo,Tetrakarn,Makarakarn
+hariti|Mediarama,Samarecarm,Me Patra,Diarahan,Amrita Shower,Invigorate 3
+astarte|One-shot Kill,Tetrakarn,Makarakarn,Insta-Heal,Amrita Shower,Single-Target Boost,Myriad Arrows
+gabriel|Mabufudyne,Ziodyne,Diarahan,Divine Judgment,Evade Wind,Ice Amp,Diamond Dust
+skadi|Mabufudyne,Tetrakarn,Vorpal Blade,Diamond Dust,Maeigaon,Ice Amp,Drain Fire
+mother-harlot|Mamudoon,Ziodyne,Sexy Dance,Mudo Boost,Maziodyne,Debilitate,Diamond Dust
+alilat|Mabufudyne,Maziodyne,Makarakarn,Repel Fire,Diamond Dust,Inferno,Repel Pierce
+forneus|Bufu,Bash,Tarukaja,Single Shot,Sharp Student,Dodge Ice,Best Friends
+polydeuces|ABSENT
+caesar|ABSENT
+oberon|Zio,Media,Mazio,Zan-ei,Survive Dark,Zionga
+take-mikazuchi|Mazio,Fatal End,Elec Break,Zionga,Auto Tarukaja,Getsu-ei,Mazionga
+goemon|Bufula,Getsu-ei,Ice Driver,Shift Boost,Counterstrike,Blade of Fury,Mabufula
+king-frost|Bufula,Freeze Boost,Rakukaja,Mabufula,Ice Break,Marakukaja,Null Ice,King and I
+naga-raja|Mazionga,Cruel Attack,Tentarafoo,Revolution,Elec Break,Confuse Boost,Null Pierce
+kamu-susano-o|Ice Age,Tempest Slash,Masukukaja,Bufudyne,High Counter,Shift Amp,Vorpal Blade
+belphegor|Mabufula,Maeiga,Dodge Light,Mudoon,Stagnant Air,Endure Light,Maeigaon
+barong|Ziodyne,Elec Boost,Elec Break,Maziodyne,Eerie Sound,Auto Masuku,Drain Elec
+odin|Maziodyne,Primal Force,Marakunda,Thunder Reign,Elec Amp,Concentrate,Spell Master
+omoikane|Zio,Dia,Rebellion,Resist Shock,Auto Rakukaja
+berith|Single Shot,Agi,Rakukaja,Power Slash,Dodge Fire,Assault Dive
+shiisaa|Mabufu,Assault Dive,Rakukaja,Ice Boost,Dodge Fire,Herculean Strike
+flauros|Agilao,Swift Strike,Auto Sukukaja,Crit Rate Boost,Apt Pupil,Herculean Strike,Evade Wind
+castor|ABSENT
+thoth|Zionga,Mahama,Diarama,Mazionga,Soul Shift,Megido,Concentrate
+mishaguji|Mazionga,Deathbound,Marin Karin,Ziodyne,Matarukaja,Vile Assault,Null Strike
+daisoujou|Hamaon,Diarahan,Growth 3,Samsara,Invigorate 3,Hama Boost,Null Dark
+kohryu|Makougaon,Mediarahan,Invigorate 3,Concentrate,Makarakarn,Tetrakarn,Spell Master
+io|ABSENT
+isis|ABSENT
+pixie|Dia,Pulinpa,Zio,Tarukaja,Resist Confuse
+silky|Bewilder,Bufu,Dia,Baisudi,Sharp Student
+tam-lin|Power Slash,Zio,Sukukaja,Fatal End,Mazio,Survive Dark
+carmen|Agilao,Tarunda,Fire Driver,Sexy Dance,Diarama,Charm Boost,Maragion
+narcissus|Marin Karin,Charm Boost,Magaru,Sexy Dance,Sharp Student,Growth 1,Dodge Slash
+queen-medb|Me Patra,Mazio,Maragi,Multi-Target Boost,Dodge Strike,Dodge Pierce,Matarunda
+saki-mitama|Diarama,Mabufu,Ice Break,Mediarama,Dekunda,Null Shock,Divine Grace
+hecate|Blazing Hell,Sexy Dance,Matarunda,Stagnant Air,Agidyne,Concentrate,Drain Fire
+titania|Bufudyne,Mabufula,Magarula,Freeze Boost,Concentrate,Mabufudyne
+raphael|Tempest Slash,Mediarama,Dekaja,Auto Maraku,Magarudyne,Angelic Grace,Heat Riser
+cybele|Makougaon,Garudyne,Diarahan,Mediarahan,Auto Maraku,Light Amp,Spell Master
+ara-mitama|Bash,Rakukaja,Provoke,Agi,Rakunda,Rage Boost
+chimera|Power Slash,Bewilder,Agi,Sonic Punch,Sukunda,Auto Tarukaja
+zouchouten|Bash,Zio,Crit Rate Boost,Auto Tarukaja,Assault Dive,Rebellion,Swift Strike
+captain-kidd|Mazio,Assault Dive,Elec Driver,Tarukaja,Shock Boost,Zionga,Swift Strike
+mithras|Makouha,Zan-ei,Rakunda,Agilao,Hama,Tentarafoo,Swift Strike,Scarlet Havoc
+palladion|ABSENT
+athena|ABSENT
+oni|Bash,Counter,Regenerate 1,Swift Strike,Anti-Electric Master,Counterstrike,Dizzy Boost
+seiten-taisei|Wild Thunder,Deathbound,Auto Tarukaja,Auto Rebellion,Charge,Gigantic Fist,Auto Mataru
+shiki-ouji|Torrent Shot,Dekaja,Kouga,Tetrakarn,Matarukaja,Evade Wind,Null Fire
+koumokuten|Herculean Strike,Magarula,Masukukaja,Gigantic Fist,Auto Tarukaja,Vile Assault,Enduring Soul
+thor|Ziodyne,Maziodyne,Gigantic Fist,High Counter,Elec Amp,God's Hand
+angel|Garu,Sukukaja,Single Shot,Patra,Resist Charm
+archangel|Kouha,Single Shot,Baisudi,Sukukaja,Holy Arrow,Apt Pupil
+principality|Hama,Kouha,Holy Arrow,Recarm,Dodge Elec,Mahama
+power|Hama,Magaru,Arrow Rain,Mahama,Torrent Shot,Dodge Dark,Revolution
+virtue|Magaru,Kouga,Null Poison,Mahama,Light Boost,Makouga
+robin-hood|Kouga,Eiga,Light Driver,Megido,Resist Ailments,Kougaon,Eigaon
+nemesis|ABSENT
+kala-nemi|ABSENT
+dominion|Makouga,Hamaon,Infuriate,Hama Boost,Samarecarm,Light Boost,Kougaon
+throne|Mahama,Maragion,Recarmdra,Samarecarm,Kougaon,Hama Boost,Mahamaon
+loki-a|Rebellion Blade,Eigaon,Resist Ailments,Debilitate,Evade Light,Akasha Arts,Megidolaon
+melchizedek|Gigantic Fist,Hamaon,Revolution,Mahamaon,Hama Boost,God's Hand,Akasha Arts
+onmoraki|Evil Touch,Tarunda,Garu,Eiha,Growth 1,Magaru
+naga|Bewilder,Single Shot,Distress Boost,Torrent Shot,Eerie Sound,Invigorate 1
+lamia|Agilao,Poisma,Resist Charm,Poison Boost,Poison Mist,Stagnant Air
+mothman|Eerie Sound,Stagnant Air,Zionga,Distress Boost,Elec Boost,Megido
+dakini|Herculean Strike,Counterstrike,Auto Tarukaja,Getsu-ei,Strike Boost,High Counter
+kurama-tengu|Magarula,Masukunda,Dodge Pierce,Tentarafoo,Garudyne,Null Dizzy
+nebiros|Evil Touch,Eigaon,Ghastly Wail,Resist Ailments,Evil Smile,Fear Boost,Mamudoon
+kumbhanda|Garudyne,Poison Arrow,Poison Boost,Dekunda,Myriad Arrows,Magarudyne,Insta-Heal
+arahabaki|Herculean Strike,Makarakarn,Null Charm,Repel Dark,Auto Maraku,Virus Breath,Repel Strike
+fortuna|Garu,Bufu,Patra,Magaru,Dodge Wind,Rakukaja,Wind Boost
+sandman|Garula,Tentarafoo,Null Confuse,Agilao,Confuse Boost,Resist Elec
+kushi-mitama|Recarm,Garula,Magaru,Wind Break,Regenerate 2,Magarula,Marakunda
+clotho|Garula,Wind Break,Rakunda,Masukunda,Me Patra,Soul Chain,Samarecarm
+lachesis|Magarula,Masukukaja,Makarakarn,Soul Chain,Mediarama,Marakunda,Evade Elec
+atropos|Magarula,Marakunda,Dekunda,Ziodyne,Garudyne,Wind Amp,Soul Link
+hypnos|ABSENT
+moros|ABSENT
+norn|Magarudyne,Panta Rhei,Wind Amp,Invigorate 3,Mediarahan,Soul Link,Salvation
+lakshmi|Diarahan,Amrita Shower,Bufudyne,Soul Link,Sexy Dance,Mabufudyne,Salvation
+valkyrie|Power Slash,Bufu,Dodge Slash,Auto Sukukaja,Vacuum Slash,Fatal End
+rakshasa|Vacuum Slash,Dodge Slash,Regenerate 1,Fatal End,Counter,Getsu-ei
+matador|Torrent Shot,Vacuum Slash,Dodge Pierce,Auto Sukukaja,Dodge Fire,Dekunda,Blade of Fury
+jikokuten|Zan-ei,Auto Sukukaja,Crit Rate Boost,Getsu-ei,Revolution,Slash Boost,Endure Dark
+cerberus|ABSENT
+hanuman|Getsu-ei,Blade of Fury,Shift Boost,Recarm,Fatal End,Evade Slash,Endure
+white-rider|Maeiga,Arrow Rain,Mudoon,Poison Arrow,Pierce Boost,Null Fear,Evade Dark
+siegfried|Deathbound,Charge,Auto Rebellion,Auto Masuku,Crit Rate Amp,Brave Blade,Slash Amp
+kali|Heat Wave,Deathbound,Marakunda,Brave Blade,Charge,High Counter,Vorpal Blade
+atavaka|Brave Blade,Maragidyne,Null Dizzy,God's Hand,Auto Mataru,Mediarahan,Firm Stance
+inugami|Poisma,Foul Breath,Poison Boost,Maragi,Media
+take-minakata|Zio,Auto Rakukaja,Dekaja,Survive Dark,Zionga,Dodge Strike,Elec Boost
+orthrus|Fatal End,Agilao,Raging Tiger,Counter,Resist Poison,Eerie Sound,Matarukaja
+vasuki|Mahama,Neuro Slash,Poison Mist,Recarmdra,Hama Boost,Counterstrike,Mahamaon
+hecatoncheires|Vile Assault,Evade Strike,Regenerate 2,Endure,Recarmdra,Heat Wave,Auto Maraku
+mada|Gigantic Fist,Agidyne,Endure,Maragidyne,Vile Assault,Null Wind,Amrita Shower,Strike Amp
+medea|ABSENT
+hell-biker|Maragidyne,Eigaon,Life Aid,Bloody Charge,Maeigaon,Evade Light,Enduring Soul
+attis|Mahamaon,Recarmdra,Samarecarm,Survival Trick,Endure,Megidolaon,Enduring Soul
+pisaca|Mudo,Eiha,Dekaja,Foul Breath,Maeiha,Mamudo
+pale-rider|Maeiha,Fatal End,Resist Fear,Mamudo,Eiga,Survive Light,Null Fear
+loa|Mamudo,Life Drain,Maeiha,Survive Light,Zionga,Marakunda,Mudo Boost
+samael|Maeiga,Masukunda,Poison Mist,Dekunda,Mudoon,Megido,Ghastly Wail
+mot|Mamudoon,Evil Smile,Null Fear,Ghastly Wail,Mazionga,Mudo Boost,Megidola
+alice|Mudoon,Maeigaon,Spirit Drain,Die For Me!,Mudo Boost,Endure Light,Megidolaon
+thanatos|Maeigaon,Mamudoon,Ghastly Wail,Dark Amp,Enduring Soul,Brave Blade,Megidolaon
+nigi-mitama|Media,Garu,Baisudi,Magaru,Sharp Student,Recarm
+mitra|Bufu,Makouha,Counter,Diarama,Kouga,Dodge Elec
+genbu|Dekunda,Auto Rakukaja,Null Confuse,Resist Strike,Null Rage,Anti-Ice Master,Resist Wind
+seiryu|Mabufula,Mediarama,Matarunda,Tetrakarn,Amrita Drop,Bufudyne
+okuninushi|Getsu-ei,Deathbound,Maragion,Marakukaja,Fire Break,Agidyne,Evade Fire
+suzaku|Maragion,Diarahan,Samarecarm,Regenerate 3,Agidyne,Fast Heal,Fire Amp
+byakko|Mabufula,Freeze Boost,Heat Wave,Soul Shift,Evade Fire,Mabufudyne,Enduring Soul
+yurlungur|Kougaon,Evade Elec,Evade Fire,Maziodyne,Revolution,Makougaon,Evade Dark
+lilim|Agi,Zio,Marin Karin,Life Drain,Mazio
+mokoi|Evil Touch,Marin Karin,Sonic Punch,Fear Boost,Charm Boost,Evil Smile
+baphomet|Maragi,Eiga,Dodge Fire,Fire Boost,Maeiga,Dark Boost,Endure Light
+incubus|Life Drain,Evil Touch,Eiga,Stagnant Air,Spirit Drain,Maragion,Drain Ability
+succubus|Maeiga,Sexy Dance,Spirit Drain,Drain Ability,Maragion,Eigaon,Evade Light
+pazuzu|Eigaon,Poison Arrow,Poison Mist,Infuriate,Neuro Slash,Masukunda,Ailment Boost
+lilith|Mabufudyne,Maziodyne,Sexy Dance,Megidola,Makarakarn,Demonic Decree,Drain Wind
+abaddon|Virus Breath,Evil Smile,Deathbound,Ailment Boost,Vile Assault,Maragidyne,Drain Ice
+beelzebub|Mamudoon,Maeigaon,Evil Smile,Demonic Decree,Megidolaon,Concentrate,Dark Amp
+eligor|Revolution,Torrent Shot,Cruel Attack,Pierce Boost,Maragion,Life Aid
+cu-chulainn|Torrent Shot,Matarukaja,Dekaja,Charge,Fast Heal,Magarula,Myriad Arrows,Shift Amp
+magatsu-izanagi|Magatsu Mandala,Auto Tarukaja,Ghastly Wail,Megidola,Ailment Boost,Maziodyne,Heat Riser
+bishamonten|Maragidyne,Vile Assault,Pierce Boost,Myriad Arrows,Crit Rate Amp,Primal Force,Pierce Amp
+qitian-dasheng|Myriad Arrows,Apt Pupil,Regenerate 3,Primal Force,Revolution,Akasha Arts,Evade Strike
+mara|Maralagidyne,Myriad Arrows,Spirit Drain,Primal Force,Charge,Pierce Amp,Drain Light
+masakado|Tempest Slash,Myriad Arrows,Magarudyne,Debilitate,Crit Rate Amp,Arms Master,Unshaken Will
+shiva|Maziodyne,Enduring Soul,Invigorate 3,Pralaya,Life Aid,God's Hand,Ali Dance
+chi-you|Primal Force,Vorpal Blade,Shift Amp,Akasha Arts,Charge,Arms Master,Drain Strike
+neko-shogun|Regenerate 1,Assault Dive,Rebellion,Sharp Student,Swift Strike,Resist Dizzy
+setanta|Torrent Shot,Auto Tarukaja,Sharp Student,Zionga,Charge,Shift Boost,Resist Fire
+cendrillon|Neuro Slash,Makouga,Slash Driver,Revolution,Null Dizzy,Vidyaraja's Blessing,Tempest Slash
+kaiwan|Virus Breath,Eerie Sound,Spirit Drain,Vile Assault,Evil Smile,Invigorate 2,Evade Pierce
+ganesha|Deathbound,Garudyne,Revolution,Gigantic Fist,Charge,Endure,Repel Pierce
+vanadis|Masquerade,Kougaon,Revolution,Soul Chain,Makougaon,Brave Blade,Ali Dance
+garuda|Garudyne,Tentarafoo,Masukukaja,Amrita Shower,Magarudyne,Panta Rhei
+houou|Maragidyne,Samarecarm,Mediarama,Divine Grace,Regenerate 3,Null Pierce,Salvation
+saturnus|Inferno,Maragidyne,Concentrate,Fire Amp,Primal Force,Heat Riser,Repel Ice
+helel|Makougaon,Heat Riser,Salvation,Morning Star,Life Aid,Spell Master,Almighty Boost,Armageddon
+gurulu|Eiha,Power Slash,Growth 1,Raging Tiger,Auto Sukukaja,Poison Mist,Poison Boost
+yamata-no-orochi|Bufula,Zio,Single Shot,Single-Target Boost,Null Freeze,Marakukaja,Cruel Attack
+kaguya|Shining Arrows,Mediarama,Divine Grace,Multi-Target Boost,High Counter,Amrita Shower,Diarahan
+girimekhala|Cruel Attack,Mudoon,Marakunda,Virus Breath,Heat Wave,Mamudoon,Repel Slash
+dionysus|Ziodyne,Marakukaja,Makarakarn,Resist Slash,Mazionga,Heat Wave,Regenerate 3
+chernobog|Tempest Slash,Maeiga,Apt Pupil,Eigaon,Poison Mist,Shift Amp,Brave Blade
+seth|Agidyne,Garudyne,Tetrakarn,Makarakarn,Fire Break,Maragidyne,Repel Ice
+baal-zebul|Magarudyne,Eigaon,Megidola,Matarukaja,Ziodyne,Maeigaon,Panta Rhei
+sandalphon|Divine Judgment,Mediarahan,Akasha Arts,Angelic Grace,Makougaon,Salvation,Drain Dark
+yatagarasu|Growth 1,Sukunda,Zan-ei,Sukukaja,Diarama,Infuriate,Masukunda
+thunderbird|Mazionga,Shock Boost,Counterstrike,Rebellion,Ziodyne,Null Elec
+quetzalcoatl|Bufula,Garudyne,Growth 3,Single-Target Boost,Bufudyne,Resist Ailments,Ice Amp
+jatayu|Garudyne,Magarula,Growth 3,Masukunda,Evade Pierce,Amrita Shower,Magarudyne
+horus|Mahamaon,Growth 3,Auto Masuku,Samarecarm,Kougaon,Amrita Shower,Evade Dark
+vishnu|Akasha Arts,Bufudyne,Ziodyne,Panta Rhei,Concentrate,Ali Dance,Salvation
+asura|Agidyne,Akasha Arts,Unshaken Will,Heat Riser,Strike Amp,God's Hand,Firm Stance
+anubis|Hamaon,Mudoon,Maeiga,Makouga,Makarakarn,Growth 2,Resist Dark
+trumpeter|Hamaon,Mudoon,High Counter,Makougaon,Resist Ailments,Mediarahan,Debilitate
+michael|Heaven's Blade,Divine Judgment,Angelic Grace,Makougaon,Maziodyne,Heat Riser,Drain Pierce
+satan|Diamond Dust,Maeigaon,Resist Ailments,Megidolaon,Concentrate,Debilitate,Repel Wind,Black Viper,Armageddon
+lucifer|Megidolaon,Debilitate,Brave Blade,Inferno,Panta Rhei,Diamond Dust,Resist Phys
+messiah|Megidolaon,God's Hand,Salvation,Enduring Soul,Regenerate 3,Invigorate 3,Null Phys,Magic Ability
+nidhoggr|Matarunda,Mudoon,Heat Wave,Virus Breath,Stagnant Air,Ailment Boost,Null Light
+uriel|Vorpal Blade,Kougaon,Sharp Student,Agidyne,Angelic Grace,Mahamaon,Heaven's Blade
+ananta|Vile Assault,Dekunda,Auto Maraku,Evade Slash,Resist Ailments,Growth 3,Drain Slash
+metatron|Makougaon,Divine Judgment,God's Hand,Megidolaon,Salvation,Light Amp,Repel Elec

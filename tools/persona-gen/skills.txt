@@ -1,0 +1,213 @@
+orpheus|Agi,Dia,Bash
+slime|Bash,Evil Touch,Raging Tiger
+arsene|Eiga,Fatal End,Dark Driver
+legion|Assault Dive,Pulinpa,Rebellion
+black-frost|Maeiga,Bufula,Matarukaja
+ose|Blade of Fury,Matarunda,Multi-Target Boost
+izanagi|Cross Slash,Ziodyne,Marakukaja
+decarabia|Megido,Tetrakarn,Invigorate 2
+loki|Agidyne,Bufudyne,Ziodyne
+susano-o|Brave Blade,Vorpal Blade,Charge
+satanael|Sinful Shell,Maeigaon,Survival Trick
+orpheus-telos|Victory Cry
+nekomata|Agi,Rakunda,Power Slash
+jack-frost|Bufu,Pulinpa,Mabufu
+jack-o-lantern|Agi,Maragi,Provoke
+hua-po|Maragi,Baisudi,Rakunda
+zorro|Magaru,Media,Wind Driver
+sati|Agilao,Maragi,Media
+orobas|Magarula,Torrent Shot,Wind Break
+mercurius|Vacuum Wave,Mediarama,Masukunda
+rangda|Myriad Arrows,Matarunda,Counterstrike
+surt|Agidyne,Deathbound,Auto Tarukaja
+futsunushi|Vorpal Blade,Bloody Charge,Apt Pupil
+apsaras|Bufu,Baisudi,Sukunda
+unicorn|Kouha,Dia,Hama
+high-pixie|Arrow Rain,Mabufu,Media
+johanna|Herculean Strike,Diarama,Strike Driver
+sarasvati|Diarama,Mabaisudi,Bufula
+ganga|Tentarafoo,Confuse Boost,Media
+parvati|Mabufula,Diarama,Mabaisudi
+anat|Cosmic Flare,Neuro Slash,Diarahan
+kikuri-hime|Bufudyne,Mabufula,Mediarama
+scathach|Mabufudyne,Magarudyne,Myriad Arrows
+penthesilea|Media,Diarama,Patra
+yakshini|Sexy Dance,Fatal End,Blade of Fury
+milady|Torrent Shot,Amrita Drop,Pierce Driver
+hariti|Mediarama,Samarecarm,Me Patra
+astarte|One-shot Kill,Tetrakarn,Makarakarn
+gabriel|Mabufudyne,Ziodyne,Diarahan
+skadi|Mabufudyne,Tetrakarn,Vorpal Blade
+mother-harlot|Mamudoon,Ziodyne,Sexy Dance
+alilat|Mabufudyne,Maziodyne,Makarakarn
+forneus|Bufu,Bash,Tarukaja
+oberon|Zio,Media,Mazio
+take-mikazuchi|Mazio,Fatal End,Elec Break
+goemon|Bufula,Getsu-ei,Ice Driver
+king-frost|Bufula,Freeze Boost,Rakukaja
+naga-raja|Mazionga,Cruel Attack,Tentarafoo
+kamu-susano-o|Ice Age,Tempest Slash,Masukukaja
+belphegor|Mabufula,Maeiga,Dodge Light
+barong|Ziodyne,Elec Boost,Elec Break
+odin|Maziodyne,Primal Force,Marakunda
+omoikane|Zio,Dia,Rebellion
+berith|Single Shot,Agi,Rakukaja
+shiisaa|Mabufu,Assault Dive,Rakukaja
+flauros|Agilao,Swift Strike,Auto Sukukaja
+thoth|Zionga,Mahama,Diarama
+mishaguji|Mazionga,Deathbound,Marin Karin
+daisoujou|Hamaon,Diarahan,Growth 3
+kohryu|Makougaon,Mediarahan,Invigorate 3
+pixie|Dia,Pulinpa,Zio
+silky|Bewilder,Bufu,Dia
+tam-lin|Power Slash,Zio,Sukukaja
+carmen|Agilao,Tarunda,Fire Driver
+narcissus|Marin Karin,Charm Boost,Magaru
+queen-medb|Me Patra,Mazio,Maragi
+saki-mitama|Diarama,Mabufu,Ice Break
+hecate|Blazing Hell,Sexy Dance,Matarunda
+titania|Bufudyne,Mabufula,Magarula
+raphael|Tempest Slash,Mediarama,Dekaja
+cybele|Makougaon,Garudyne,Diarahan
+ara-mitama|Bash,Rakukaja,Provoke
+chimera|Power Slash,Bewilder,Agi
+zouchouten|Bash,Zio,Crit Rate Boost
+captain-kidd|Mazio,Assault Dive,Elec Driver
+mithras|Makouha,Zan-ei,Rakunda
+oni|Bash,Counter,Regenerate 1
+seiten-taisei|Wild Thunder,Deathbound,Auto Tarukaja
+shiki-ouji|Torrent Shot,Dekaja,Kouga
+koumokuten|Herculean Strike,Magarula,Masukukaja
+thor|Ziodyne,Maziodyne,Gigantic Fist
+angel|Garu,Sukukaja,Single Shot
+archangel|Kouha,Single Shot,Baisudi
+principality|Hama,Kouha,Holy Arrow
+power|Hama,Magaru,Arrow Rain
+virtue|Magaru,Kouga,Null Poison
+robin-hood|Kouga,Eiga,Light Driver
+dominion|Makouga,Hamaon,Infuriate
+throne|Mahama,Maragion,Recarmdra
+loki-a|Rebellion Blade,Eigaon,Resist Ailments
+melchizedek|Gigantic Fist,Hamaon,Revolution
+onmoraki|Evil Touch,Tarunda,Garu
+naga|Bewilder,Single Shot,Distress Boost
+lamia|Agilao,Poisma,Resist Charm
+mothman|Eerie Sound,Stagnant Air,Zionga
+dakini|Herculean Strike,Counterstrike,Auto Tarukaja
+kurama-tengu|Magarula,Masukunda,Dodge Pierce
+nebiros|Evil Touch,Eigaon,Ghastly Wail
+kumbhanda|Garudyne,Poison Arrow,Poison Boost
+arahabaki|Herculean Strike,Makarakarn,Null Charm
+fortuna|Garu,Bufu,Patra
+sandman|Garula,Tentarafoo,Null Confuse
+kushi-mitama|Recarm,Garula,Magaru
+clotho|Garula,Wind Break,Rakunda
+lachesis|Magarula,Masukukaja,Makarakarn
+atropos|Magarula,Marakunda,Dekunda
+norn|Magarudyne,Panta Rhei,Wind Amp
+lakshmi|Diarahan,Amrita Shower,Bufudyne
+valkyrie|Power Slash,Bufu,Dodge Slash
+rakshasa|Vacuum Slash,Dodge Slash,Regenerate 1
+matador|Torrent Shot,Vacuum Slash,Dodge Pierce
+jikokuten|Zan-ei,Auto Sukukaja,Crit Rate Boost
+hanuman|Getsu-ei,Blade of Fury,Shift Boost
+white-rider|Maeiga,Arrow Rain,Mudoon
+siegfried|Deathbound,Charge,Auto Rebellion
+kali|Heat Wave,Deathbound,Marakunda
+atavaka|Brave Blade,Maragidyne,Null Dizzy
+inugami|Poisma,Foul Breath,Poison Boost
+take-minakata|Zio,Auto Rakukaja,Dekaja
+orthrus|Fatal End,Agilao,Raging Tiger
+vasuki|Mahama,Neuro Slash,Poison Mist
+hecatoncheires|Vile Assault,Evade Strike,Regenerate 2
+mada|Gigantic Fist,Agidyne,Endure
+hell-biker|Maragidyne,Eigaon,Life Aid
+attis|Mahamaon,Recarmdra,Samarecarm
+pisaca|Mudo,Eiha,Dekaja
+pale-rider|Maeiha,Fatal End,Resist Fear
+loa|Mamudo,Life Drain,Maeiha
+samael|Maeiga,Masukunda,Poison Mist
+mot|Mamudoon,Evil Smile,Null Fear
+alice|Mudoon,Maeigaon,Spirit Drain
+thanatos|Maeigaon,Mamudoon,Ghastly Wail
+nigi-mitama|Media,Garu,Baisudi
+mitra|Bufu,Makouha,Counter
+genbu|Dekunda,Auto Rakukaja,Null Confuse
+seiryu|Mabufula,Mediarama,Matarunda
+okuninushi|Getsu-ei,Deathbound,Maragion
+suzaku|Maragion,Diarahan,Samarecarm
+byakko|Mabufula,Freeze Boost,Heat Wave
+yurlungur|Kougaon,Evade Elec,Evade Fire
+lilim|Agi,Zio,Marin Karin
+mokoi|Evil Touch,Marin Karin,Sonic Punch
+baphomet|Maragi,Eiga,Dodge Fire
+incubus|Life Drain,Evil Touch,Eiga
+succubus|Maeiga,Sexy Dance,Spirit Drain
+pazuzu|Eigaon,Poison Arrow,Poison Mist
+lilith|Mabufudyne,Maziodyne,Sexy Dance
+abaddon|Virus Breath,Evil Smile,Deathbound
+beelzebub|Mamudoon,Maeigaon,Evil Smile
+eligor|Revolution,Torrent Shot,Cruel Attack
+cu-chulainn|Torrent Shot,Matarukaja,Dekaja
+magatsu-izanagi|Magatsu Mandala,Auto Tarukaja,Ghastly Wail
+bishamonten|Maragidyne,Vile Assault,Pierce Boost
+qitian-dasheng|Myriad Arrows,Apt Pupil,Regenerate 3
+mara|Maralagidyne,Myriad Arrows,Spirit Drain
+masakado|Tempest Slash,Myriad Arrows,Magarudyne
+shiva|Maziodyne,Enduring Soul,Invigorate 3
+chi-you|Primal Force,Vorpal Blade,Shift Amp
+neko-shogun|Regenerate 1,Assault Dive,Rebellion
+setanta|Torrent Shot,Auto Tarukaja,Sharp Student
+cendrillon|Neuro Slash,Makouga,Slash Driver
+kaiwan|Virus Breath,Eerie Sound,Spirit Drain
+ganesha|Deathbound,Garudyne,Revolution
+vanadis|Masquerade,Kougaon,Revolution
+garuda|Garudyne,Tentarafoo,Masukukaja
+houou|Maragidyne,Samarecarm,Mediarama
+saturnus|Inferno,Maragidyne,Concentrate
+helel|Makougaon,Heat Riser,Salvation
+gurulu|Eiha,Power Slash,Growth 1
+yamata-no-orochi|Bufula,Zio,Single Shot
+kaguya|Shining Arrows,Mediarama,Divine Grace
+girimekhala|Cruel Attack,Mudoon,Marakunda
+dionysus|Ziodyne,Marakukaja,Makarakarn
+chernobog|Tempest Slash,Maeiga,Apt Pupil
+seth|Agidyne,Garudyne,Tetrakarn
+baal-zebul|Magarudyne,Eigaon,Megidola
+sandalphon|Divine Judgment,Mediarahan,Akasha Arts
+yatagarasu|Growth 1,Sukunda,Zan-ei
+thunderbird|Mazionga,Shock Boost,Counterstrike
+quetzalcoatl|Bufula,Garudyne,Growth 3
+jatayu|Garudyne,Magarula,Growth 3
+horus|Mahamaon,Growth 3,Auto Masuku
+vishnu|Akasha Arts,Bufudyne,Ziodyne
+asura|Agidyne,Akasha Arts,Unshaken Will
+anubis|Hamaon,Mudoon,Maeiga
+trumpeter|Hamaon,Mudoon,High Counter
+michael|Heaven's Blade,Divine Judgment,Angelic Grace
+satan|Diamond Dust,Maeigaon,Resist Ailments
+lucifer|Megidolaon,Debilitate,Brave Blade
+messiah|Megidolaon,God's Hand,Salvation
+nidhoggr|Matarunda,Mudoon,Heat Wave
+uriel|Vorpal Blade,Kougaon,Sharp Student
+ananta|Vile Assault,Dekunda,Auto Maraku
+metatron|Makougaon,Divine Judgment,God's Hand
+hermes|Power Slash,Agi,Bash
+trismegistus|Maragi,Vacuum Slash,Assault Dive
+lucia|Full Analysis,Jamming,Sylphid Aura
+juno|Full Analysis,Jamming,Sylphid Aura
+artemisia|Bufula,Mabufu,Fatal End
+leanan-sidhe|Media,Diarama,Patra
+polydeuces|Zio,Dia,Sonic Punch
+caesar|Zio,Sonic Punch,Dia
+castor|Fatal End,Blade of Fury,Heat Wave
+io|Garu,Dia,Patra
+isis|Garu,Media,Patra
+palladion|Arrow Rain,Swift Strike,Tarukaja
+athena|Arrow Rain,Swift Strike,Tarukaja
+nemesis|Zionga,Kougaon,Mediarama
+kala-nemi|Kouga,Mahama,Arrow Rain
+hypnos|Agidyne,Bufudyne,Garudyne
+moros|Bufudyne,Mabufudyne,Garudyne
+cerberus|Eiga,Maeiga,Mamudo
+medea|Maragidyne,Neuro Slash,Spring of Life

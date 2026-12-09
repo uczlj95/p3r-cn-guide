@@ -1,0 +1,347 @@
+Agi|亚基
+Agidyne|亚基达因
+Agilao|亚基拉欧
+Akasha Arts|虚无艺术
+Amrita Drop|甘露水滴
+Amrita Shower|甘露之雨
+Angelic Grace|大天使的庇佑
+Apt Pupil|建言
+Arrow Rain|箭浴
+Assault Dive|俯冲突击
+Auto Maraku|自动玛哈拉库卡加
+Auto Masuku|自动玛哈斯库卡加
+Auto Rakukaja|自动拉库卡加
+Auto Rebellion|自动反叛
+Auto Sukukaja|自动斯库卡加
+Auto Tarukaja|自动塔尔卡加
+Baisudi|拜斯堤
+Bash|突击
+Bewilder|欺敌奇招
+Blade of Fury|愤怒之刃
+Blazing Hell|大燃烧
+Bloody Charge|鲜血蓄力
+Brave Blade|勇气之击
+Bufu|布芙
+Bufudyne|布芙达因
+Bufula|布芙拉
+Charge|蓄力
+Charm Boost|魅惑率UP
+Concentrate|专心致志
+Confuse Boost|混乱率UP
+Cosmic Flare|宇宙火焰
+Counter|反击
+Counterstrike|重反击
+Crit Rate Boost|暴击UP
+Cross Slash|十文字斩
+Cruel Attack|爆破攻击
+Dark Driver|终极暗强化
+Deathbound|死亡界限
+Debilitate|女巫诅咒
+Dekaja|迪卡加
+Dekunda|迪坤达
+Dia|迪亚
+Diamond Dust|钻石尘
+Diarahan|迪亚拉翰
+Diarama|迪亚拉玛
+Distress Boost|动摇UP
+Divine Grace|诸神庇佑
+Divine Judgment|神之审判
+Dodge Fire|火焰识破
+Dodge Light|光识破
+Dodge Pierce|贯穿识破
+Dodge Slash|斩击识破
+Eerie Sound|闪光噪声
+Eiga|耶加
+Eigaon|耶加翁
+Eiha|耶哈
+Elec Boost|电击强化
+Elec Break|消除电击防御
+Elec Driver|终极电击强化
+Endure|坚忍
+Enduring Soul|不屈斗志
+Evade Elec|真·电击识破
+Evade Fire|真·火焰识破
+Evade Strike|真·打击识破
+Evil Smile|恶魔微笑
+Evil Touch|恶魔之触
+Fatal End|死亡终结
+Fire Driver|终极火焰强化
+Foul Breath|恶臭气息
+Freeze Boost|冻结率UP
+Garu|加尔
+Garudyne|加尔达因
+Garula|加尔拉
+Getsu-ei|月影
+Ghastly Wail|亡者喟叹
+Gigantic Fist|巨人铁拳
+God's Hand|神之手
+Growth 1|初级成长
+Growth 3|高级成长
+Hama|哈玛
+Hamaon|哈玛翁
+Heat Riser|灼热奋起
+Heat Wave|灼热波浪
+Heaven's Blade|天军之剑
+Herculean Strike|金刚发破
+High Counter|超反击
+Holy Arrow|天使之箭
+Ice Age|冰河时代
+Ice Break|消除冰冻防御
+Ice Driver|终极冰冻强化
+Inferno|炼狱
+Infuriate|终焉预言
+Invigorate 2|中气功
+Invigorate 3|大气功
+Kouga|克加
+Kougaon|克加翁
+Kouha|克哈
+Life Aid|胜利气息
+Life Drain|吸血
+Light Driver|终极光强化
+Mabaisudi|玛哈拜斯堤
+Mabufu|玛哈布芙
+Mabufudyne|玛哈布芙达因
+Mabufula|玛哈布芙拉
+Maeiga|玛哈耶加
+Maeigaon|玛哈耶加翁
+Maeiha|玛哈耶哈
+Magaru|玛哈加尔
+Magarudyne|玛哈加尔达因
+Magarula|玛哈加尔拉
+Magatsu Mandala|祸津曼荼罗
+Mahama|玛翰玛
+Mahamaon|玛翰玛翁
+Makarakarn|玛卡拉康
+Makouga|玛哈克加
+Makougaon|玛哈克加翁
+Makouha|玛哈克哈
+Mamudo|玛哈姆多
+Mamudoon|玛哈姆多翁
+Maragi|玛哈拉基
+Maragidyne|玛哈拉基达因
+Maragion|玛哈拉基翁
+Marakukaja|玛哈拉库卡加
+Marakunda|玛哈拉坤达
+Maralagidyne|魔罗拉基达因
+Marin Karin|马琳卡琳
+Masquerade|化装舞会
+Masukukaja|玛哈斯库卡加
+Masukunda|玛哈斯坤达
+Matarukaja|玛哈塔尔卡加
+Matarunda|玛哈塔伦达
+Mazio|玛哈吉欧
+Maziodyne|玛哈吉欧达因
+Mazionga|玛哈吉欧加
+Me Patra|梅帕特拉
+Media|梅迪亚
+Mediarahan|梅迪亚拉翰
+Mediarama|梅迪拉玛
+Megido|米吉多
+Megidola|米吉多拉
+Megidolaon|米吉多拉翁
+Mudo|姆多
+Mudoon|姆多翁
+Multi-Target Boost|全体攻击强化
+Myriad Arrows|刹那五月雨击
+Neuro Slash|神经碎断
+Null Charm|魅惑无效
+Null Confuse|混乱无效
+Null Dizzy|昏厥无效
+Null Fear|恐惧无效
+Null Poison|毒无效
+One-shot Kill|一枪毙命
+Panta Rhei|万物流转
+Patra|帕特拉
+Pierce Boost|贯穿强化
+Pierce Driver|终极贯穿强化
+Poisma|施毒术
+Poison Arrow|毒箭
+Poison Boost|中毒率UP
+Poison Mist|毒雾
+Power Slash|威力斩击
+Primal Force|纯真突刺
+Provoke|恶毒咒骂
+Pulinpa|普林帕
+Raging Tiger|大虎
+Rakukaja|拉库卡加
+Rakunda|拉坤达
+Rebellion|反叛
+Rebellion Blade|反抗之刃
+Recarm|利卡姆
+Recarmdra|利卡姆多拉
+Regenerate 1|小治愈促进
+Regenerate 2|中治愈促进
+Regenerate 3|大治愈促进
+Resist Ailments|异常状态耐性
+Resist Charm|魅惑耐性
+Resist Fear|恐惧耐性
+Revolution|革命
+Salvation|救世主之愈
+Samarecarm|萨玛利卡姆
+Sexy Dance|性感之舞
+Sharp Student|指导
+Shift Amp|高级交接强化
+Shift Boost|交接强化
+Shining Arrows|辉箭
+Shock Boost|触电率UP
+Sinful Shell|罪人之壳
+Single Shot|单发
+Slash Driver|终极斩击强化
+Sonic Punch|音速拳
+Spirit Drain|吸魔
+Stagnant Air|污秽空气
+Strike Driver|终极打击强化
+Sukukaja|斯库卡加
+Sukunda|斯坤达
+Survival Trick|生还把戏
+Swift Strike|电光石火
+Tarukaja|塔尔卡加
+Tarunda|塔伦达
+Tempest Slash|五月雨斩
+Tentarafoo|颠塔拉弗
+Tetrakarn|提特拉康
+Torrent Shot|百万射击
+Unshaken Will|坚定意志
+Vacuum Slash|真空斩
+Vacuum Wave|真空波
+Victory Cry|胜利呐喊
+Vile Assault|凶恶突击
+Virus Breath|病毒之息
+Vorpal Blade|空间杀法
+Wild Thunder|狂雷
+Wind Amp|高级疾风强化
+Wind Break|消除疾风防御
+Wind Driver|终极疾风强化
+Zan-ei|残影
+Zio|吉欧
+Ziodyne|吉欧达因
+Zionga|吉欧加
+Full Analysis|高阶分析
+Jamming|干扰
+Sylphid Aura|希尔芙灵气
+Shock Noise|冲击噪声
+Escape Route|逃离路线
+Tartarus Search|塔尔塔罗斯侦测
+Spring of Life|生命之泉
+Ailment Boost|异常状态率UP
+Ali Dance|阿里舞步
+Almighty Boost|万能强化
+Anti-Electric Master|电击免疫
+Anti-Fire Master|火焰免疫
+Anti-Ice Master|冰霜免疫
+Anti-Wind Master|疾风免疫
+Armageddon|末日审判
+Arms Master|武道达人
+Auto Mataru|自动玛哈拉库卡加
+Best Friends|至交好友
+Black Viper|黑蝰蛇
+Cadenza|合奏曲
+Crit Rate Amp|高级暴击UP
+Dark Amp|高级暗黑强化
+Dark Boost|暗黑强化
+Demonic Decree|魔王密令
+Die For Me!|为我而死！
+Dizzy Boost|昏厥率UP
+Dodge Dark|暗黑识破
+Dodge Elec|电击识破
+Dodge Ice|冰霜识破
+Dodge Strike|打击识破
+Dodge Wind|疾风识破
+Drain Ability|吸收能力
+Drain Dark|暗黑吸收
+Drain Elec|电击吸收
+Drain Fire|火焰吸收
+Drain Ice|冰霜吸收
+Drain Light|光吸收
+Drain Pierce|贯穿吸收
+Drain Slash|斩击吸收
+Drain Strike|打击吸收
+Drain Wind|疾风吸收
+Elec Amp|高级电击强化
+Endure Dark|暗黑坚忍
+Endure Light|光坚忍
+Evade Dark|真·暗黑识破
+Evade Ice|真·冰霜识破
+Evade Light|真·光识破
+Evade Pierce|真·贯穿识破
+Evade Slash|真·斩击识破
+Evade Wind|真·疾风识破
+Fast Heal|快速治愈
+Fear Boost|恐惧率UP
+Fire Amp|高级火焰强化
+Fire Boost|火焰强化
+Fire Break|火焰破防
+Firm Stance|坚定架势
+Growth 2|中级成长
+Hama Boost|破魔率UP
+Ice Amp|高级冰霜强化
+Ice Boost|冰霜强化
+Insta-Heal|瞬间的治愈
+Invigorate 1|小气功
+Jack Brothers|杰克兄弟
+King and I|吾乃王者
+Light Amp|高级光强化
+Light Boost|光强化
+Magic Ability|魔术才能
+Morning Star|晨星
+Mudo Boost|冥道率UP
+Null Dark|暗黑无效
+Null Distress|动摇无效
+Null Elec|电击无效
+Null Fire|火焰无效
+Null Freeze|冻结无效
+Null Ice|冰霜无效
+Null Light|光无效
+Null Phys|物理无效
+Null Pierce|贯穿无效
+Null Rage|愤怒无效
+Null Shock|触电无效
+Null Slash|斩击无效
+Null Strike|打击无效
+Null Wind|疾风无效
+Pierce Amp|高级贯穿强化
+Pralaya|劫火
+Rage Boost|愤怒率UP
+Repel Dark|暗黑反射
+Repel Elec|电击反射
+Repel Fire|火焰反射
+Repel Ice|冰霜反射
+Repel Light|光反射
+Repel Pierce|贯穿反射
+Repel Slash|斩击反射
+Repel Strike|打击反射
+Repel Wind|疾风反射
+Resist Confuse|混乱耐性
+Resist Dark|暗黑耐性
+Resist Distress|动摇耐性
+Resist Dizzy|昏厥耐性
+Resist Elec|电击耐性
+Resist Fire|火焰耐性
+Resist Freeze|冻结耐性
+Resist Ice|冰霜耐性
+Resist Light|光耐性
+Resist Phys|物理耐性
+Resist Pierce|贯穿耐性
+Resist Poison|毒耐性
+Resist Rage|愤怒耐性
+Resist Shock|触电耐性
+Resist Slash|斩击耐性
+Resist Strike|打击耐性
+Resist Wind|疾风耐性
+Samsara|轮回
+Scarlet Havoc|绯红浩劫
+Single-Target Boost|单体攻击强化
+Slash Amp|高级斩击强化
+Slash Boost|斩击强化
+Soul Chain|灵魂锁链
+Soul Link|灵魂链接
+Soul Shift|交接
+Spell Master|魔术达人
+Strike Amp|高级打击强化
+Strike Boost|打击强化
+Survive Dark|暗黑存活
+Survive Light|光存活
+Thunder Reign|雷霆统治
+Trickster|诡计大师
+Vidyaraja's Blessing|毘沙门天之祝福
+Wind Boost|疾风强化

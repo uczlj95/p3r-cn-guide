@@ -1,0 +1,91 @@
+.moon-poster{
+  width:720px;position:relative;overflow:hidden;border-radius:2px;
+  padding:0 0 34px;color:#e9efff;
+  background:linear-gradient(168deg,#0c1734 0%,#081029 52%,#060a16 100%);
+  font-family:"Inter","Microsoft YaHei","PingFang SC",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+/* 底部冷光：纯色半透明椭圆，保证导出可见 */
+.moon-poster .mp-glow{position:absolute;left:-150px;bottom:-240px;width:640px;height:440px;border-radius:50%;
+  background:rgba(74,140,230,.055);pointer-events:none}
+/* 头版封面图：官方 key art 完整比例展示，图注排在图下 */
+.moon-poster .mp-cover{position:relative;z-index:2;margin:16px 0 0}
+.moon-poster .mp-cover img{display:block;width:100%;height:auto}
+.moon-poster .mp-cover figcaption{display:block;padding:8px 40px 0;font:700 9.5px/1.4 Arial;letter-spacing:2px;color:#7d92b4}
+
+/* 刊头 */
+.moon-poster .mp-head{position:relative;z-index:3;padding:32px 40px 20px;background:transparent;border:0}
+.moon-poster .mp-brandline{display:flex;align-items:center}
+.moon-poster .mp-badge{display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;border-radius:4px;
+  background:#6ea8ff;color:#06101f;font:800 10px/26px Arial;letter-spacing:.5px;margin-right:10px}
+.moon-poster .mp-kicker{font:700 10px/1 Arial;letter-spacing:2.6px;color:#93a5c4;margin-right:10px}
+.moon-poster .mp-vol{font:700 10px/1 Arial;letter-spacing:1.6px;color:#5f7ba6}
+.moon-poster .mp-date{margin-left:auto;font:600 10px/1 Arial;letter-spacing:.6px;color:#93a5c4;white-space:nowrap}
+.moon-poster .mp-titleline{display:flex;align-items:baseline;margin-top:16px}
+.moon-poster .mp-titleline h2{font-size:34px;line-height:1.1;letter-spacing:-.6px;font-weight:800;margin:0}
+.moon-poster .mp-sub{font:400 10.5px/1 Arial;color:#7d92b4;letter-spacing:1.2px;margin-left:12px}
+.moon-poster .mp-rule{height:3px;margin-top:14px;background:linear-gradient(90deg,#6ea8ff 0%,#3d5f96 46%,rgba(61,95,150,.15) 100%)}
+
+/* 数据条：4 等分，固定宽度保证导出稳定 */
+.moon-poster .mp-stats{position:relative;z-index:3;display:flex;padding:0 40px;margin-top:22px}
+.moon-poster .mp-stat{width:151px;margin-right:12px;padding:13px 14px 12px;border-radius:6px;
+  background:rgba(255,255,255,.045);border:1px solid rgba(120,152,206,.24)}
+.moon-poster .mp-stat:last-child{margin-right:0}
+.moon-poster .mp-stat-label{display:block;font:600 10px/1 Arial;letter-spacing:1.4px;color:#8fa4c6;margin-bottom:8px}
+.moon-poster .mp-stat-num{display:flex;align-items:baseline}
+.moon-poster .mp-stat-num b{font:800 26px/1 Arial;font-variant-numeric:tabular-nums;color:#ffffff}
+.moon-poster .mp-stat-num i{font:600 11px/1 Arial;font-style:normal;color:#7d92b4;margin-left:3px}
+.moon-poster .mp-stat-bar{height:4px;margin-top:10px;background:rgba(255,255,255,.14);border-radius:2px;overflow:hidden}
+.moon-poster .mp-stat-bar span{display:block;height:4px;border-radius:2px;min-width:2px}
+.moon-poster .mp-tone-blue .mp-stat-num b{color:#9cc4ff}
+.moon-poster .mp-tone-blue .mp-stat-bar span{background:linear-gradient(90deg,#4a8ce6,#9cc4ff)}
+.moon-poster .mp-tone-gold .mp-stat-num b{color:#ffd98a}
+.moon-poster .mp-tone-gold .mp-stat-bar span{background:linear-gradient(90deg,#c99a34,#ffd166)}
+.moon-poster .mp-tone-pink .mp-stat-num b{color:#ff9fb2}
+.moon-poster .mp-tone-pink .mp-stat-bar span{background:linear-gradient(90deg,#d95b7a,#ff9fb2)}
+.moon-poster .mp-tone-mint .mp-stat-num b{color:#8ee6c8}
+.moon-poster .mp-tone-mint .mp-stat-bar span{background:linear-gradient(90deg,#3fa98a,#8ee6c8)}
+
+/* 双栏主体 */
+.moon-poster .mp-body{position:relative;z-index:3;display:flex;padding:0 40px;margin-top:26px}
+.moon-poster .mp-col-main{width:392px;margin-right:20px}
+.moon-poster .mp-col-side{width:228px}
+.moon-poster .mp-h3{display:block;font:700 10px/1 Arial;letter-spacing:2px;color:#ffd166;margin:0 0 10px;
+  padding-bottom:7px;border-bottom:1px solid rgba(120,152,206,.24)}
+.moon-poster .mp-h3 em{font-style:normal;color:#5d7ba8;margin-right:8px;letter-spacing:1px}
+
+.moon-poster .mp-timeline{list-style:none;margin:0;padding:0}
+.moon-poster .mp-timeline li{display:flex;align-items:flex-start;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.moon-poster .mp-timeline li:last-child{border-bottom:0}
+.moon-poster .mp-dot{flex:none;width:7px;height:7px;border-radius:50%;margin:6px 10px 0 0;background:#6ea8ff}
+.moon-poster .mp-dot.t-main{background:#ffd166}
+.moon-poster .mp-dot.t-social{background:#ff9fb2}
+.moon-poster .mp-dot.t-request{background:#8ee6c8}
+.moon-poster .mp-dot.t-limit{background:#ff6b85}
+.moon-poster .mp-timeline b{display:block;font-size:12.5px;line-height:1.45;font-weight:600;color:#e9efff}
+.moon-poster .mp-timeline small{display:block;font-size:10.5px;line-height:1.5;color:#7d92b4;margin-top:2px}
+
+.moon-poster .mp-next{list-style:none;margin:0;padding:0}
+.moon-poster .mp-next li{display:flex;align-items:flex-start;padding:7px 0}
+.moon-poster .mp-idx{flex:none;width:16px;height:16px;border-radius:3px;margin:1px 9px 0 0;text-align:center;
+  font:700 9px/16px Arial;color:#8fb4e8;background:rgba(110,168,255,.12);border:1px solid rgba(110,168,255,.22)}
+.moon-poster .mp-next b{display:block;font-size:12px;line-height:1.45;font-weight:600;color:#dfe8fa}
+.moon-poster .mp-next small{display:block;font-size:10px;line-height:1.5;color:#7489ab;margin-top:1px}
+
+.moon-poster .mp-empty{font-size:11.5px;line-height:1.7;color:#7489ab;padding:10px 0}
+
+/* 引言 */
+.moon-poster .mp-quote{position:relative;z-index:3;margin:24px 40px 0;padding:14px 16px 14px 20px;
+  border-left:2px solid #ffd166;background:rgba(255,209,102,.05)}
+.moon-poster .mp-quote p{margin:0;font-size:12.5px;line-height:1.75;color:#c9d8f0}
+.moon-poster .mp-quote em{font-style:normal;color:#ffd166;font-weight:700;margin-right:6px}
+
+/* 页脚 */
+.moon-poster .mp-foot{position:relative;z-index:3;display:flex;align-items:center;margin:26px 40px 0;
+  padding:12px 0 0;background:transparent;border-top:1px solid rgba(120,152,206,.22);border-radius:0;
+  font:400 9.5px/1.5 Arial;letter-spacing:1px;color:#6d82a6}
+.moon-poster .mp-foot b{color:#9fb6d8;letter-spacing:1.6px;margin-right:8px}
+.moon-poster .mp-foot span:last-child{margin-left:auto}
+
+.moon-actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 8px}
+.moon-wrap{background:#050912;border:1px solid var(--edge);border-radius:10px;padding:20px;overflow:auto;max-width:100%}

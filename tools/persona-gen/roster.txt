@@ -1,0 +1,213 @@
+orpheus|Orpheus|Fool|1|0
+slime|Slime|Fool|12|0
+arsene|Arsène|Fool|23|1
+legion|Legion|Fool|26|0
+black-frost|Black Frost|Fool|37|0
+ose|Ose|Fool|41|0
+izanagi|Izanagi|Fool|46|1
+decarabia|Decarabia|Fool|54|0
+loki|Loki|Fool|69|0
+susano-o|Susano-o|Fool|77|0
+satanael|Satanael|Fool|89|1
+orpheus-telos|Orpheus Telos|Fool|91|0
+hermes|Hermes|Magician|1|0
+trismegistus|Trismegistus|Magician|1|0
+nekomata|Nekomata|Magician|3|0
+jack-frost|Jack Frost|Magician|8|0
+jack-o-lantern|Jack-o'-Lantern|Magician|15|0
+hua-po|Hua Po|Magician|19|0
+zorro|Zorro|Magician|22|1
+sati|Sati|Magician|29|0
+orobas|Orobas|Magician|39|0
+mercurius|Mercurius|Magician|43|1
+rangda|Rangda|Magician|50|0
+surt|Surt|Magician|60|0
+futsunushi|Futsunushi|Magician|74|0
+apsaras|Apsaras|Priestess|2|0
+unicorn|Unicorn|Priestess|11|0
+lucia|Lucia|Priestess|18|0
+juno|Juno|Priestess|18|0
+high-pixie|High Pixie|Priestess|20|0
+johanna|Johanna|Priestess|28|1
+sarasvati|Sarasvati|Priestess|32|0
+ganga|Ganga|Priestess|41|0
+parvati|Parvati|Priestess|48|0
+anat|Anat|Priestess|53|1
+kikuri-hime|Kikuri-Hime|Priestess|61|0
+scathach|Scathach|Priestess|75|0
+penthesilea|Penthesilea|Empress|20|0
+artemisia|Artemisia|Empress|20|0
+leanan-sidhe|Leanan Sidhe|Empress|21|0
+yakshini|Yakshini|Empress|32|0
+milady|Milady|Empress|36|1
+hariti|Hariti|Empress|48|0
+astarte|Astarte|Empress|54|1
+gabriel|Gabriel|Empress|62|0
+skadi|Skadi|Empress|68|0
+mother-harlot|Mother Harlot|Empress|77|0
+alilat|Alilat|Empress|84|0
+forneus|Forneus|Emperor|7|0
+polydeuces|Polydeuces|Emperor|14|0
+caesar|Caesar|Emperor|14|0
+oberon|Oberon|Emperor|16|0
+take-mikazuchi|Take-Mikazuchi|Emperor|23|0
+goemon|Goemon|Emperor|27|1
+king-frost|King Frost|Emperor|34|0
+naga-raja|Naga Raja|Emperor|43|0
+kamu-susano-o|Kamu Susano-o|Emperor|47|1
+belphegor|Belphegor|Emperor|53|0
+barong|Barong|Emperor|63|0
+odin|Odin|Emperor|74|0
+omoikane|Omoikane|Hierophant|7|0
+berith|Berith|Hierophant|13|0
+shiisaa|Shiisaa|Hierophant|23|0
+flauros|Flauros|Hierophant|33|0
+castor|Castor|Hierophant|39|0
+thoth|Thoth|Hierophant|40|0
+mishaguji|Mishaguji|Hierophant|48|0
+daisoujou|Daisoujou|Hierophant|59|0
+kohryu|Kohryu|Hierophant|71|0
+io|Io|Lovers|1|0
+isis|Isis|Lovers|1|0
+pixie|Pixie|Lovers|2|0
+silky|Silky|Lovers|5|0
+tam-lin|Tam Lin|Lovers|13|0
+carmen|Carmen|Lovers|19|1
+narcissus|Narcissus|Lovers|23|0
+queen-medb|Queen Medb|Lovers|28|0
+saki-mitama|Saki Mitama|Lovers|36|0
+hecate|Hecate|Lovers|42|1
+titania|Titania|Lovers|49|0
+raphael|Raphael|Lovers|60|0
+cybele|Cybele|Lovers|67|0
+ara-mitama|Ara Mitama|Chariot|6|0
+chimera|Chimera|Chariot|9|0
+zouchouten|Zouchouten|Chariot|14|0
+captain-kidd|Captain Kidd|Chariot|18|1
+mithras|Mithras|Chariot|24|0
+palladion|Palladion|Chariot|27|0
+athena|Athena|Chariot|27|0
+oni|Oni|Chariot|31|0
+seiten-taisei|Seiten Taisei|Chariot|40|1
+shiki-ouji|Shiki-Ouji|Chariot|45|0
+koumokuten|Koumokuten|Chariot|52|0
+thor|Thor|Chariot|64|0
+angel|Angel|Justice|4|0
+archangel|Archangel|Justice|10|0
+principality|Principality|Justice|16|0
+power|Power|Justice|25|0
+virtue|Virtue|Justice|32|0
+robin-hood|Robin Hood|Justice|37|1
+nemesis|Nemesis|Justice|37|0
+kala-nemi|Kala-Nemi|Justice|37|0
+dominion|Dominion|Justice|42|0
+throne|Throne|Justice|52|0
+loki-a|Loki A|Justice|60|1
+melchizedek|Melchizedek|Justice|66|0
+onmoraki|Onmoraki|Hermit|8|0
+naga|Naga|Hermit|17|0
+lamia|Lamia|Hermit|25|0
+mothman|Mothman|Hermit|31|0
+dakini|Dakini|Hermit|38|0
+kurama-tengu|Kurama Tengu|Hermit|46|0
+nebiros|Nebiros|Hermit|52|0
+kumbhanda|Kumbhanda|Hermit|61|0
+arahabaki|Arahabaki|Hermit|68|0
+fortuna|Fortuna|Fortune|15|0
+sandman|Sandman|Fortune|20|0
+kushi-mitama|Kushi Mitama|Fortune|28|0
+clotho|Clotho|Fortune|37|0
+lachesis|Lachesis|Fortune|44|0
+atropos|Atropos|Fortune|56|0
+hypnos|Hypnos|Fortune|56|0
+moros|Moros|Fortune|56|0
+norn|Norn|Fortune|65|0
+lakshmi|Lakshmi|Fortune|73|0
+valkyrie|Valkyrie|Strength|10|0
+rakshasa|Rakshasa|Strength|15|0
+matador|Matador|Strength|22|0
+jikokuten|Jikokuten|Strength|29|0
+cerberus|Cerberus|Strength|35|0
+hanuman|Hanuman|Strength|36|0
+white-rider|White Rider|Strength|46|0
+siegfried|Siegfried|Strength|54|0
+kali|Kali|Strength|63|0
+atavaka|Atavaka|Strength|72|0
+inugami|Inugami|Hanged|10|0
+take-minakata|Take-Minakata|Hanged|20|0
+orthrus|Orthrus|Hanged|27|0
+vasuki|Vasuki|Hanged|38|0
+hecatoncheires|Hecatoncheires|Hanged|47|0
+mada|Mada|Hanged|57|0
+medea|Medea|Hanged|63|0
+hell-biker|Hell Biker|Hanged|65|0
+attis|Attis|Hanged|73|0
+pisaca|Pisaca|Death|15|0
+pale-rider|Pale Rider|Death|23|0
+loa|Loa|Death|33|0
+samael|Samael|Death|41|0
+mot|Mot|Death|58|0
+alice|Alice|Death|68|0
+thanatos|Thanatos|Death|78|0
+nigi-mitama|Nigi Mitama|Temperance|12|0
+mitra|Mitra|Temperance|22|0
+genbu|Genbu|Temperance|30|0
+seiryu|Seiryu|Temperance|38|0
+okuninushi|Okuninushi|Temperance|44|0
+suzaku|Suzaku|Temperance|55|0
+byakko|Byakko|Temperance|63|0
+yurlungur|Yurlungur|Temperance|71|0
+lilim|Lilim|Devil|8|0
+mokoi|Mokoi|Devil|18|0
+baphomet|Baphomet|Devil|30|0
+incubus|Incubus|Devil|37|0
+succubus|Succubus|Devil|47|0
+pazuzu|Pazuzu|Devil|56|0
+lilith|Lilith|Devil|65|0
+abaddon|Abaddon|Devil|76|0
+beelzebub|Beelzebub|Devil|81|0
+eligor|Eligor|Tower|31|0
+cu-chulainn|Cu Chulainn|Tower|40|0
+magatsu-izanagi|Magatsu-Izanagi|Tower|50|1
+bishamonten|Bishamonten|Tower|60|0
+qitian-dasheng|Qitian Dasheng|Tower|67|0
+mara|Mara|Tower|75|0
+masakado|Masakado|Tower|79|0
+shiva|Shiva|Tower|82|0
+chi-you|Chi You|Tower|86|0
+neko-shogun|Neko Shogun|Star|17|0
+setanta|Setanta|Star|29|0
+cendrillon|Cendrillon|Star|36|1
+kaiwan|Kaiwan|Star|42|0
+ganesha|Ganesha|Star|51|0
+vanadis|Vanadis|Star|58|1
+garuda|Garuda|Star|64|0
+houou|Houou|Star|70|0
+saturnus|Saturnus|Star|76|0
+helel|Helel|Star|88|0
+gurulu|Gurulu|Moon|14|0
+yamata-no-orochi|Yamata-no-Orochi|Moon|25|0
+kaguya|Kaguya|Moon|34|1
+girimekhala|Girimekhala|Moon|39|0
+dionysus|Dionysus|Moon|49|0
+chernobog|Chernobog|Moon|56|0
+seth|Seth|Moon|62|0
+baal-zebul|Baal Zebul|Moon|72|0
+sandalphon|Sandalphon|Moon|80|0
+yatagarasu|Yatagarasu|Sun|24|0
+thunderbird|Thunderbird|Sun|35|0
+quetzalcoatl|Quetzalcoatl|Sun|45|0
+jatayu|Jatayu|Sun|55|0
+horus|Horus|Sun|67|0
+vishnu|Vishnu|Sun|78|0
+asura|Asura|Sun|85|0
+anubis|Anubis|Judgement|40|0
+trumpeter|Trumpeter|Judgement|59|0
+michael|Michael|Judgement|70|0
+satan|Satan|Judgement|82|0
+lucifer|Lucifer|Judgement|89|0
+messiah|Messiah|Judgement|91|0
+nidhoggr|Nidhoggr|Aeon|47|0
+uriel|Uriel|Aeon|57|0
+ananta|Ananta|Aeon|73|0
+metatron|Metatron|Aeon|87|0

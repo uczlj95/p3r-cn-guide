@@ -1,0 +1,35 @@
+{
+  "platforms": {
+    "bilibili": {
+      "name": "B 站",
+      "status": "curated",
+      "lastSuccess": "2026-12-04T15:00:00.000Z",
+      "items": [
+        {"title":"《女神异闻录3 Reload》全社群解锁条件与地点","url":"https://search.bilibili.com/all?keyword=%E5%A5%B3%E7%A5%9E%E5%BC%82%E9%97%BB%E5%BD%953%20Reload%20%E5%85%A8%E7%A4%BE%E7%BE%A4","topic":"社群","author":"公开视频","date":"2024"},
+        {"title":"P3R 塔尔塔罗斯爬塔与失踪者救援攻略","url":"https://search.bilibili.com/all?keyword=P3R%20%E5%A1%94%E5%B0%94%E5%A1%94%E7%BD%97%E6%96%AF%20%E6%95%91%E6%8F%B4","topic":"塔尔塔罗斯","author":"公开视频","date":"2024"},
+        {"title":"P3R 人格面具合成与全书收集路线","url":"https://search.bilibili.com/all?keyword=P3R%20%E4%BA%BA%E6%A0%BC%E9%9D%A2%E5%85%B7%20%E5%90%88%E6%88%90","topic":"面具","author":"公开视频","date":"2024"},
+        {"title":"女神异闻录3 Reload 伊丽莎白委托清单","url":"https://search.bilibili.com/all?keyword=%E5%A5%B3%E7%A5%9E%E5%BC%82%E9%97%BB%E5%BD%953%20%E4%BC%8A%E4%B8%BD%E8%8E%8E%E7%99%BD%20%E5%A7%94%E6%89%98","topic":"委托","author":"公开视频","date":"2024"}
+      ]
+    },
+    "douyin": {
+      "name": "抖音精选",
+      "status": "curated",
+      "lastSuccess": "2026-12-04T15:00:00.000Z",
+      "items": [
+        {"title":"P3R 新手入门：影时间与日程管理","url":"https://www.douyin.com/search/%E5%A5%B3%E7%A5%9E%E5%BC%82%E9%97%BB%E5%BD%953%20Reload%20%E6%94%BB%E7%95%A5","topic":"入门","author":"公开视频","date":"2024"},
+        {"title":"P3R 社群MAX日程安排","url":"https://www.douyin.com/search/P3R%20%E7%A4%BE%E7%BE%A4MAX","topic":"社群","author":"公开视频","date":"2024"},
+        {"title":"P3R 满月作战boss打法","url":"https://www.douyin.com/search/P3R%20%E6%BB%A1%E6%9C%88%E4%BD%9C%E6%88%98","topic":"战斗","author":"公开视频","date":"2024"}
+      ]
+    },
+    "xiaohongshu": {
+      "name": "小红书",
+      "status": "curated",
+      "lastSuccess": "2026-12-04T15:00:00.000Z",
+      "items": [
+        {"title":"P3R 全社群解锁条件一览表","url":"https://www.xiaohongshu.com/search_result?keyword=P3R%E5%85%A8%E7%A4%BE%E7%BE%A4%E8%A7%A3%E9%94%81","topic":"社群","author":"公开笔记","date":"2024"},
+        {"title":"女神异闻录3 Reload 伊丽莎白委托速查","url":"https://www.xiaohongshu.com/search_result?keyword=%E5%A5%B3%E7%A5%9E%E5%BC%82%E9%97%BB%E5%BD%953%20%E5%A7%94%E6%89%98","topic":"委托","author":"公开笔记","date":"2024"},
+        {"title":"P3R 恋爱线攻略与RANK9选项","url":"https://www.xiaohongshu.com/search_result?keyword=P3R%20%E6%81%8B%E7%88%B1%E7%BA%BF","topic":"恋爱","author":"公开笔记","date":"2024"}
+      ]
+    }
+  }
+}

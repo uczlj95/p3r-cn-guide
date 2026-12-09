@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><title>Persona 3 Reload 中文攻略站 · 影时间手册</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/moon-post.css"></head>
+<body><header><div class="bar"><a class="brand" href="#home" aria-label="攻略站首页"><em>P3R</em><span>影时间手册<small>SHADOW HOUR GUIDE</small></span></a><nav aria-label="主导航"><a href="#home">总览</a><a href="#plan">每日安排</a><a href="#chapters">章节攻略</a><a href="#lists">分类清单</a><a href="#confidants">社群</a><a href="#requests">委托大全</a><a href="#personas">人格面具</a><a href="#enemies">暗影图鉴</a><a href="#progress">我的进度</a><a href="#paper">满月月报</a></nav><button id="search-open" class="search-btn" aria-label="全网搜攻略"><span class="ico" data-ico="search"></span><span>全网搜攻略</span><kbd>/</kbd></button></div></header>
+<main id="app" tabindex="-1"><div class="loading">正在读取攻略…</div></main>
+<dialog id="search-dialog" aria-labelledby="search-title">
+  <div class="dialog-top"><h2 id="search-title">搜索攻略</h2><button data-close aria-label="关闭搜索">×</button></div>
+  <div class="chips search-modes" role="group" aria-label="搜索范围"><button class="chip on" id="mode-web" aria-pressed="true">全网攻略</button><button class="chip" id="mode-local" aria-pressed="false">站内攻略</button></div>
+  <form id="guide-search"><input id="q" aria-label="攻略关键词" autocomplete="off" maxlength="120" type="search" placeholder="例如：教皇社群怎么解锁？"><button class="btn primary" type="submit">搜索</button></form>
+  <div id="results" aria-live="polite"></div>
+</dialog>
+<dialog id="detail"><div id="detail-inner"></div></dialog>
+<footer><div><b>P3R</b> 影时间手册 <i>/</i> 玩家攻略</div><span>非官方玩家攻略 · 游戏画面与商标归 Atlus / SEGA 所有</span><a href="https://www.atlus.com/p3reload/" target="_blank" rel="noopener">官方素材</a></footer>
+<script type="module" src="/app.js"></script></body></html>
