@@ -250,6 +250,24 @@ WHERE excluded.stamp > progress_marks.stamp
 
 统一约束：只接受 http/https、拒绝带账号密码的 URL、剔除站内已知的聚合站与视频站、标题/摘要/域名至少要命中 P3R 相关词。查询自动补「Persona 3 Reload」「攻略」。进程内 LRU 式缓存 3 分钟 / 最多 128 条。
 
+### 8.4 外部依赖与断网表现
+
+服务端只有三个外部接口，其余网络请求都发生在浏览器侧。
+
+| 依赖 | 入口 | 超时 | 不可达时 |
+| --- | --- | --- | --- |
+| 攻略快讯 | `/api/feed` → Google News RSS | 8s | 按分类回退 `feed.json` 快照，页面标「上次采集快照」 |
+| B 站视频 | `/api/videos` → `api.bilibili.com` | 9s | 按话题回退 `video-feed.json` 快照，30s 后重试 |
+| 全网搜索 | `/api/web-search` → 360 / Google News / 必应 | 5.5s / 6s / 5s | 三源依次失败后只返回站内结果，并给百度/必应直达链接 |
+
+浏览器侧直连、不经过上述接口的：
+
+- **视频封面**：`video-feed.json` 中约 30 条封面指向 `i0/i1/i2.hdslb.com`，断网时封面缺失，标题、UP 主、播放量照常显示。
+- **站外出处链接**：`missions.json` 64 条、`enemy-data.js` 16 条、`play-guides.js` 10 条、`social.json` 10 条、`requests.json` 2 条，点击时才请求外站。
+- **数据目录页**：`data-directory.html` 的「全网搜索」按钮直接调 `/api/web-search`，与主站搜索共用同一降级链。
+
+开发工具里会联网的只有 `tools/refresh-video-snapshot.mjs`（手动采集 B 站快照，9s 超时），不参与运行；`tools/transcribe-video.mjs` 走本机 ffmpeg / Whisper，不需要网络。
+
 ---
 
 ## 9. 样式方法
