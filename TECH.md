@@ -92,7 +92,7 @@ drizzle/               建表 SQL
 ```
 
 - `server.mjs` 启动前若没有 `dist/server/index.js`，会先跑一次构建。
-- `/api/progress` 额外做本地防护：只接受 `localhost` / `127.0.0.1` 同源请求，POST 校验 `Origin`，请求体上限 50 KB。
+- `/api/progress` 额外做访问防护：接受 `localhost`、`127.0.0.1` 及 RFC 1918 私有局域网 IPv4 地址的同源请求，要求使用实际服务端口；POST 校验 `Origin`，请求体上限 50 KB。
 - 其余接口和静态资源全部交给构建产物处理。
 
 ### 4.3 启动细节

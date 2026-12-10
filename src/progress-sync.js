@@ -1,4 +1,13 @@
 // Keep unsent edits separately so a failed request or another tab cannot replace an entire save.
+function uuid(){
+  if(crypto.randomUUID)return crypto.randomUUID();
+  // 局域网 HTTP 不是安全上下文，部分浏览器只提供 getRandomValues。
+  const bytes=crypto.getRandomValues(new Uint8Array(16));
+  bytes[6]=(bytes[6]&15)|64;bytes[8]=(bytes[8]&63)|128;
+  const hex=[...bytes].map(b=>b.toString(16).padStart(2,'0')).join('');
+  return `${hex.slice(0,8)}-${hex.slice(8,12)}-${hex.slice(12,16)}-${hex.slice(16,20)}-${hex.slice(20)}`;
+}
+
 export function createProgressSync(onUpdate,allowed){
   const legacy={mission:'p3r-shadow-progress-v1',guide:'p3r-play-checks-v1',request:'p3r-request-checks-v1',day:'p3r-day-checks-v1',persona:'p3r-persona-checks-v1',enemy:'p3r-enemy-checks-v1'};
   const prefix='p3r-sync-v2:';
@@ -30,7 +39,7 @@ export function createProgressSync(onUpdate,allowed){
       const vals=read(kind);
       const dates=saved(prefix+'guest-dates',{});
       for(const id of list){
-        if(checked){vals.add(id);dates[kind+'/'+id]=Date.now()+'-'+crypto.randomUUID()}
+        if(checked){vals.add(id);dates[kind+'/'+id]=Date.now()+'-'+uuid()}
         else{vals.delete(id);delete dates[kind+'/'+id]}
       }
       localStorage.setItem(prefix+'guest-dates',JSON.stringify(dates));
@@ -40,7 +49,7 @@ export function createProgressSync(onUpdate,allowed){
         const item=kind+'/'+id;
         const base=saved(key('edit:',item),null)||saved(key('rows'),[]).find(x=>x.item===item);
         const clock=Math.max(Date.now(),Number((base?.stamp||'0').split('-')[0])+1);
-        localStorage.setItem(key('edit:',item),JSON.stringify({item,checked,stamp:clock+'-'+crypto.randomUUID()}));
+        localStorage.setItem(key('edit:',item),JSON.stringify({item,checked,stamp:clock+'-'+uuid()}));
       }
       message='正在保存到云端…';
     }

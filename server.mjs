@@ -23,8 +23,12 @@ http.createServer(async(req,res)=>{
       return;
     }
     if(req.url==='/api/progress'){
-      const origin='http://'+req.headers.host;
-      if(!['http://localhost:'+port,'http://127.0.0.1:'+port].includes(origin)||
+      const url=new URL('http://'+req.headers.host),origin=url.origin;
+      const ip=url.hostname.split('.').map(Number);
+      const local=['localhost','127.0.0.1'].includes(url.hostname);
+      const privateLAN=ip.length===4&&ip.every(n=>Number.isInteger(n)&&n>=0&&n<=255)&&
+        (ip[0]===10||(ip[0]===172&&ip[1]>=16&&ip[1]<=31)||(ip[0]===192&&ip[1]===168));
+      if(Number(url.port||80)!==port||(!local&&!privateLAN)||
          (req.method==='POST'&&req.headers.origin&&req.headers.origin!==origin)){
         res.writeHead(403);res.end();return;
       }
@@ -46,4 +50,5 @@ http.createServer(async(req,res)=>{
   } catch {
     res.writeHead(500);res.end('Request failed');
   }
-}).listen(port,'127.0.0.1',()=>console.log('http://127.0.0.1:'+port));
+// }).listen(port,'127.0.0.1',()=>console.log('http://127.0.0.1:'+port));
+}).listen(port,'0.0.0.0',()=>console.log('http://0.0.0.0:'+port));  //兼容局域网访问
