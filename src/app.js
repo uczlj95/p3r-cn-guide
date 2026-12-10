@@ -314,7 +314,7 @@ function planPage(){
   const keyTotal=planDays.filter(d=>d.key).length;
   const nav=[['全部','全年',planDays.length],...planMonths.map(m=>[m.id,m.title,m.days.length])];
   const doneCount=planDays.filter(d=>marked.has(d.keyId)).length;
-  return `<div class="page">${title('CALENDAR / DAY BY DAY','每日安排',`把 ${planDays.length} 天按日期排好，照着做即可。社群对话选项按 RANK 完整展开，满月与守卫 BOSS 节点可直接点开弱点打法。${planData.note||''}`)}
+  return `<div class="page">${title('CALENDAR / DAY BY DAY','每日安排',`把 ${planDays.length} 天按日期排好，照着做即可。社群对话选项按 RANK 完整展开，满月与守卫 BOSS 节点可直接点开弱点打法。剧情跳转（如 4 月主角昏迷）与未逐日收录的日子不单独列出。${planData.note||''}`)}
   <div class="workspace">${sideNav(nav,planMonth,'plan')}<section class="sheet">
     <header class="chapter-brief"><small>已完成 ${doneCount} / ${planDays.length} 天</small><h2>${esc(month?month.title+' · '+month.focus:'全年日程 · 4月—3月')}</h2><p>${esc(month?`本月 ${month.days.length} 天安排`:'按月份查看，勾选后进度会同步保存。')}</p></header>
     <div class="search" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px"><input id="plan-q" type="search" value="${esc(planTerm)}" placeholder="搜索日期、事项或标签…" style="flex:1;min-width:220px;background:#0c1428;border:1px solid var(--edge);border-radius:6px;padding:9px 12px"><button class="btn" data-plan-search>搜索</button></div>
