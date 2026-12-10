@@ -36,7 +36,7 @@ export const enemies=[
     where:'5月9日 · 岩户台站',scheduleDates:['5.9'],
     weak:[],resist:[],nulls:['冰'],repel:[],drain:[],
     threat:'倒计时',
-    tactics:['没有稳定属性弱点，别为了找弱点反复换人；直接用火/电/风与物理集火。','由加莉的火、顺平的物理与真田的电最顺手，风花负责分析。','战斗有倒计时提示，优先保证输出与回复，不要在无效属性上浪费回合。'],
+    tactics:['没有稳定属性弱点，别为了找弱点反复换人；直接用火/电/风与物理集火。','由加莉的风、顺平的物理与真田的电最顺手，风花负责分析。','战斗有倒计时提示，优先保证输出与回复，不要在无效属性上浪费回合。'],
     team:'由加莉 + 顺平 + 真田',source:'fullMoon'
   },
   {
@@ -68,8 +68,8 @@ export const enemies=[
     where:'7月7日 · 昭和川大道',scheduleDates:['7.7'],
     weak:['冰'],resist:['贯通'],nulls:['火'],repel:[],drain:[],
     threat:'火无效 · 贯通耐性',
-    tactics:['火无效且贯通耐性，优先用冰属性打弱点。','主角带冰系面具，风花用冰系技能补刀；避免李相逢的贯通输出。','打倒后立刻触发总攻击，减少它释放异常与增益的机会。'],
-    team:'主角（冰）+ 风花 + 由加莉',source:'fullMoon'
+    tactics:['火无效且贯通耐性，优先用冰属性打弱点。','主角带冰系面具主攻，由加莉管回复，风花负责分析；别用火与贯通。','打倒后立刻触发总攻击，减少它释放异常与增益的机会。'],
+    team:'主角（冰）+ 由加莉（回复）+ 风花（分析）',source:'fullMoon'
   },
   {
     id:'tank-form',name:'战车形态暗影',en:'Tank-Form Shadow',group:'story',level:34,
@@ -84,16 +84,16 @@ export const enemies=[
     where:'8月6日 · 地下基地',scheduleDates:['8.6'],
     weak:['火','冰','电','风'],resist:['斩击','打击','贯通'],repel:[],drain:[],
     threat:'物理耐性 · 属性输出',
-    tactics:['物理耐性高，改用火/冰/电/风魔法。','由加莉火、风花冰、真田电、主角风可以轮转打弱点。','与战车形态暗影同日，先把回复道具与SP留到后半段。'],
-    team:'由加莉 + 风花 + 真田',source:'fullMoon'
+    tactics:['物理耐性高，改用火/冰/电/风魔法。','顺平火、真田电、由加莉风，主角补冰，轮转就能打穿四种弱点。','与战车形态暗影同日，先把回复道具与SP留到后半段。'],
+    team:'顺平（火）+ 真田（电）+ 由加莉（风）',source:'fullMoon'
   },
   {
     id:'justice',name:'正义',en:'Justice',group:'story',level:34,
     where:'8月6日 · 地下基地',scheduleDates:['8.6'],
     weak:[],resist:['火','冰','电','风','光','暗'],repel:[],drain:[],
     threat:'魔法耐性 · 物理输出',
-    tactics:['魔法被耐性，物理攻击更有效。','真田、顺平、虎狼丸的物理技可以稳定造成伤害。','它行动前会蓄力，留意风花提示，必要时用防御或减攻应对。'],
-    team:'真田 + 顺平 + 虎狼丸',source:'fullMoon'
+    tactics:['魔法被耐性，物理攻击更有效。','真田、顺平、埃癸斯的物理技可以稳定造成伤害。','它行动前会蓄力，留意风花提示，必要时用防御或减攻应对。'],
+    team:'真田（打击）+ 顺平（斩击）+ 埃癸斯（贯通）',source:'fullMoon'
   },
   {
     id:'hermit',name:'隐者',en:'Hermit',group:'story',level:41,
@@ -101,7 +101,7 @@ export const enemies=[
     weak:['火','冰'],resist:[],nulls:['电','风','暗'],repel:[],drain:[],
     threat:'充电 · 电风暗无效',
     tactics:['电、风、暗无效，切火/冰或物理输出。','提示充电时集中火力打断节奏，不要分散打杂兵。','带解除异常道具；它的异常与持续伤害会拖垮后期。'],
-    team:'由加莉（火）+ 风花（冰）+ 真田',source:'fullMoon'
+    team:'顺平（火）+ 主角（冰）+ 风花（分析）',source:'fullMoon'
   },
   {
     id:'fortune',name:'命运',en:'Fortune',group:'story',level:48,
@@ -117,7 +117,7 @@ export const enemies=[
     weak:['火','冰','电','风'],resist:['斩击','贯通'],repel:['打击'],drain:[],
     threat:'反射打击 · 魔法弱点',
     tactics:['打击会被反射，改用魔法或斩击/贯通。','四属性都能打弱点，按队伍现有技能灵活切换。','和命运同日，先打力量还是命运都行；按手上的SP决定顺序。'],
-    team:'由加莉 + 风花 + 真田',source:'fullMoon'
+    team:'顺平（火）+ 真田（电）+ 由加莉（风）',source:'fullMoon'
   },
   {
     id:'jin-takaya',name:'真田隆哉与辰巳',en:'Jin & Takaya',group:'story',level:53,
@@ -174,7 +174,7 @@ export const enemies=[
     where:'Thebel · 11F',scheduleDates:['4.22'],
     weak:['风'],resist:['火'],nulls:[],repel:[],drain:[],
     threat:'本体弱风 · 手弱火',
-    tactics:['本体弱风，主角或风花用风属性打倒地。','随行的魔法手弱火，顺平/由加莉用火快速清掉。','把本体和手都打倒后再触发总攻击，效率最高。'],
+    tactics:['本体弱风，主角用风属性打倒地。','随行的魔法手弱火，顺平用火快速清掉。','把本体和手都打倒后再触发总攻击，效率最高。'],
     team:'主角（风）+ 顺平（火）',source:'beastWheel'
   },
   {
@@ -191,7 +191,7 @@ export const enemies=[
     weak:['火'],resist:['风'],nulls:[],repel:[],drain:['冰'],
     threat:'吸收冰 · 弱点火',
     tactics:['冰会被吸收，千万别用冰系输出或回血。','弱火，用火属性打倒地触发总攻击。','5月23日推进到43F时会经过，顺手解决即可。'],
-    team:'由加莉（火）+ 顺平',source:'guardians'
+    team:'顺平（火）+ 由加莉（风）',source:'guardians'
   },
   {
     id:'heretic-magus',name:'异端术师',en:'Heretic Magus',group:'guardian',level:13,
@@ -230,8 +230,8 @@ export const enemies=[
     where:'Tziah · 105F',
     weak:['贯通'],resist:[],nulls:['火','冰','电','风'],repel:[],drain:[],
     threat:'四属性无效 · 贯通弱点',
-    tactics:['四属性无效，建议用物理贯通输出。','真田的贯通技、埃癸斯的物理技都很合适。','与处刑之冠同层，先解决会吸风的那体再慢慢打。'],
-    team:'真田（贯通）+ 埃癸斯',source:'guardians'
+    tactics:['四属性无效，建议用物理贯通输出。','埃癸斯的贯通技最合适，真田用打击补伤害。','与处刑之冠同层，先解决会吸风的那体再慢慢打。'],
+    team:'埃癸斯（贯通）+ 真田（打击）',source:'guardians'
   },
   {
     id:'executioners-crown',name:'处刑之冠',en:"Executioner's Crown",group:'guardian',level:37,
@@ -239,7 +239,7 @@ export const enemies=[
     weak:['火'],resist:[],nulls:['光'],repel:[],drain:['风'],
     threat:'吸收风 · 弱点火',
     tactics:['弱火，风会被吸收，别用风属性。','光无效，用火属性打倒地后接总攻击。','和血腥圣母同层，队伍里同时带贯通与火最稳。'],
-    team:'由加莉（火）+ 真田（贯通）',source:'guardians'
+    team:'顺平（火）+ 真田（打击）',source:'guardians'
   },
   {
     id:'imposing-skyscraper',name:'威严摩天楼',en:'Imposing Skyscraper',group:'guardian',level:39,
@@ -247,15 +247,15 @@ export const enemies=[
     weak:[],resist:['贯通'],nulls:[],repel:[],drain:['风'],
     threat:'吸收风 · 贯通耐性',
     tactics:['风会被吸收，贯通也耐性；用火/冰/电或斩击、打击。','它防御很高，先上攻击增益再用神通法压血。','112F附近宝箱与失踪者较多，打完记得继续推进。'],
-    team:'由加莉（火）+ 风花（冰）+ 顺平（打击）',source:'guardians'
+    team:'顺平（火）+ 由加莉（风）+ 风花（分析）',source:'guardians'
   },
   {
     id:'rampaging-sand',name:'暴走沙尘',en:'Rampaging Sand',group:'guardian',level:43,
     where:'Tziah · 125F',
     weak:['打击'],resist:['火','冰','电','风'],nulls:[],repel:[],drain:[],
     threat:'四属性耐性 · 打击弱点',
-    tactics:['四属性耐性，改用打击系物理。','顺平、真田、埃癸斯都能打出倒地。','先解除自身减益，再打弱点触发总攻击。'],
-    team:'顺平（打击）+ 真田',source:'guardians'
+    tactics:['四属性耐性，改用打击系物理。','只有真田的打击技能触发弱点，其他人别在无效属性上浪费回合。','先解除自身减益，再打弱点触发总攻击。'],
+    team:'真田（打击）+ 顺平（火）',source:'guardians'
   },
   {
     id:'raging-turret',name:'狂暴炮台',en:'Raging Turret',group:'guardian',level:43,
@@ -296,7 +296,7 @@ export const enemies=[
     where:'Adamah · 230F',
     weak:['火'],resist:['打击'],nulls:['冰'],repel:['贯通'],drain:['光'],
     threat:'弱火 · 反射贯通',
-    tactics:['弱火，顺平或由加莉负责打弱点。','贯通被反射，光会被吸收；不要用这两类攻击。','与复仇城堡同场，先集火小怪降低压力。'],
+    tactics:['弱火，顺平负责打弱点。','贯通被反射，光会被吸收；不要用这两类攻击。','与复仇城堡同场，先集火小怪降低压力。'],
     team:'顺平（火）+ 由加莉',source:'comeback'
   },
   {
@@ -346,8 +346,8 @@ export const enemies=[
     where:'Thebel · 1—26F 随机稀有',
     weak:['打击'],resist:[],nulls:[],repel:[],drain:[],
     threat:'3 回合逃跑 · 高回避',
-    tactics:['弱打击，顺平的 Bash 或主角打击系面具打倒地后接总攻击。','回避很高，先上 Sukunda 或让队友分散索敌，避免它直接跑掉。','击杀给约 250—300 EXP 与世界硬币（卖 1000 日元），前期最划算的刷级对象。'],
-    team:'顺平（打击）+ 主角',source:'rareHands'
+    tactics:['弱打击，真田的 Bash 或主角打击系面具打倒地后接总攻击。','回避很高，先上 Sukunda 或让队友分散索敌，避免它直接跑掉。','击杀给约 250—300 EXP 与世界硬币（卖 1000 日元），前期最划算的刷级对象。'],
+    team:'真田（打击）+ 主角',source:'rareHands'
   },
   {
     id:'treasure-hand',name:'宝藏之手',en:'Treasure Hand',group:'elite',level:12,
@@ -387,7 +387,7 @@ export const enemies=[
     weak:['打击'],resist:[],nulls:[],repel:[],drain:[],
     threat:'物理反射 · 弱打击',
     tactics:['弱打击，但它会给自己贴 Tetrakarn（物理反射），看到反射罩就停手。','反射期间改用魔法或神通法磨血，罩子消失后再用打击收尾。','也会给自己 Sukukaja，命中不稳时先降回避。'],
-    team:'顺平（打击）+ 主角（神通法）',source:'rareHands'
+    team:'真田（打击）+ 主角（神通法）',source:'rareHands'
   },
   {
     id:'luxury-hand',name:'荣华之手',en:'Luxury Hand',group:'elite',level:58,
@@ -435,7 +435,7 @@ export const enemies=[
     weak:['斩击','打击','贯通'],resist:[],nulls:[],repel:[],drain:[],
     threat:'物理弱点 · 元素抗性',
     tactics:['三个物理属性都能打弱点，埃癸斯、顺平、真田轮流上就能连续倒地。','深层蒙纳多的个体元素全无效、只弱打击，进门前先看清是哪一种。','血量偏高，建议在它行动前就打出总攻击。'],
-    team:'埃癸斯（贯通）+ 顺平（打击）',source:'tartarusTable'
+    team:'埃癸斯（贯通）+ 顺平（斩击）',source:'tartarusTable'
   },
   {
     id:'reaper',name:'猎杀者',en:'The Reaper',group:'elite',level:90,
@@ -443,7 +443,7 @@ export const enemies=[
     weak:[],resist:[],nulls:[],repel:[],drain:[],
     threat:'8000 HP · 每回合多次行动',
     tactics:['没有弱点也没有耐性，纯拼输出与续航；推荐 70 级以上、最好 85 级再挑战。','每回合能行动多次并会连续攻击弱点，务必保持减攻、防御增益与满血。','开场先用风花的神通法拿增益，再全队神通法爆发；有 Armageddon 可以直接 9999 收掉。','击败掉落血腥纽扣（卖 10 万日元），也是伊丽莎白委托之一；不想打就换层或走传送器。'],
-    team:'肯 + 虎狼丸 + 真田',source:'reaper'
+    team:'虎狼丸（火）+ 真田（打击）+ 由加莉（回复）',source:'reaper'
   }
 ];
 
