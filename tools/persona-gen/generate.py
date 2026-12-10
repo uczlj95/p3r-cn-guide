@@ -171,7 +171,7 @@ lines += [
     '',
 ]
 OUT = D.parent.parent / 'src' / 'persona-data.js'
-OUT.write_text('\n'.join(lines), encoding='utf-8')
+OUT.write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
 print('generated', len(out), 'personas ->', OUT)
 print('missing cn names:', sum(1 for p in out if p['name'] == p['_en']))
 print('missing skills:', sum(1 for p in out if not p['skills']))
