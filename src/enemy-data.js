@@ -260,9 +260,9 @@ export const enemies=[
   {
     id:'raging-turret',name:'狂暴炮台',en:'Raging Turret',group:'guardian',level:43,
     where:'Tziah · 126F',
-    weak:['风'],resist:[],nulls:[],repel:[],drain:[],
-    threat:'子弹预告 · 自我增益',
-    tactics:['弱风，用风属性打倒地。','看子弹数判断行动：3发是增益、2发是蓄力重击、1发是全体热浪；对应防御或解除增益。','防御很高，先上攻防增益再开神通法。'],
+    weak:['风'],resist:[],nulls:['斩击'],repel:[],drain:[],
+    threat:'子弹预告 · 自我增益 · 斩击无效',
+    tactics:['弱风，用风属性打倒地；斩击无效，别浪费回合在斩击上。','看子弹数判断行动：3发是增益、2发是蓄力重击、1发是全体热浪；对应防御或解除增益。','防御很高，先上攻防增益再开神通法。'],
     team:'主角（风）+ 风花 + 真田',source:'ragingTurret'
   },
 
@@ -310,9 +310,9 @@ export const enemies=[
   {
     id:'musha-squad',name:'武者小队',en:'Musha Squad',group:'monad',level:75,
     where:'Adamah · 255F 深层蒙纳多',
-    weak:['冰','风'],resist:[],nulls:[],repel:['斩击','打击','冰','风'],drain:['光','冰','风'],
-    threat:'单体弱点 · 群体吸收',
-    tactics:['小队里不同个体弱冰或弱风，但其他个体会吸收/反射同类属性；只用单体技能点名弱点。','范围冰/风容易给敌人回血，改用神通法或万能伤害做群体输出。','先把会吸收属性的个体处理掉，再安全用属性连招。'],
+    weak:['冰','风'],resist:[],nulls:[],repel:['斩击','打击','火','电','暗'],drain:['光','冰','风'],
+    threat:'两名弱冰风 · 全体反斩击 · 两名吸冰风',
+    tactics:['四名武者分两波：两名弱冰/风，另两名无弱点并吸收冰/风；全体都反射斩击，另分别反射打击、火、电、暗。','范围冰/风会给无弱点的两名回血，只用单体技能点名，或改用神通法做群体输出。','先点名弱冰/风的两个逐个击破，再处理吸收属性的剩下两名。'],
     team:'主角（单体冰/风）+ 神通法',source:'musha'
   },
   {
@@ -385,7 +385,7 @@ export const enemies=[
     id:'opulent-hand',name:'全盛之手',en:'Opulent Hand',group:'elite',level:42,
     where:'Tziah · 119—144F 随机稀有',
     weak:['打击'],resist:[],nulls:[],repel:[],drain:[],
-    threat:'物理反射 · 弱打击',
+    threat:'700 HP · 会贴物理反射 · 弱打击',
     tactics:['弱打击，但它会给自己贴 Tetrakarn（物理反射），看到反射罩就停手。','反射期间改用魔法或神通法磨血，罩子消失后再用打击收尾。','也会给自己 Sukukaja，命中不稳时先降回避。'],
     team:'真田（打击）+ 主角（神通法）',source:'rareHands'
   },

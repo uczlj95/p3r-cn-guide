@@ -50,6 +50,28 @@ fusion_alias = {
     '吉祥天女':'吉祥天',
 }
 
+# The fusion table prints materials with its own translations. Rewrite them back to
+# the site's canonical names so a recipe never points at a Persona that doesn't exist here.
+fusion_material_alias = {v: k for k, v in fusion_alias.items()}
+fusion_material_alias.update({
+    '俄耳普斯 改': '俄耳甫斯·改',
+    '凶鸟': '格鲁鲁',    # Gurulu（月亮 Lv14），合成表中沿用旧名「凶鸟」
+    '恶灵': '莫考伊',    # Mokoi（恶魔 Lv18），繁中旧译「惡靈」
+    '娜迦': '那伽',
+    '娜迦之王': '那伽之王',
+})
+
+def rewrite_materials(fs):
+    m = re.match(r'^(【[^】]*】)?(.*)$', fs)
+    prefix, body = (m.group(1) or ''), m.group(2)
+    parts = [p.strip() for p in re.split(r'[+＋]', body) if p.strip()]
+    fixed = []
+    for p in parts:
+        pm = re.match(r'^(.+?)([（(].*[)）])$', p)
+        core, paren = (pm.group(1), pm.group(2)) if pm else (p, '')
+        fixed.append(fusion_material_alias.get(core.strip(), core.strip()) + paren)
+    return prefix + '+'.join(fixed)
+
 # Same-name Personas: clarify which version this entry is.
 disambiguation = {
     'loki-a': 'P5R 联动版洛基（正义 Lv60），与愚者系的洛基是不同面具。',
@@ -119,6 +141,8 @@ for query, en, arc, lv, dlc in roster:
         fs = fs or '普通合成：以游戏内天鹅绒房间配方为准'
     if query in disambiguation:
         note = disambiguation[query] + (' ' + note if note else '')
+    if '+' in fs or '＋' in fs:
+        fs = rewrite_materials(fs)
     out.append({
         'id': pid, 'name': name, 'arcana': acn, 'level': int(lv), 'trait': trait,
         'skills': zh_skills, 'fusion': [fs], 'note': note,

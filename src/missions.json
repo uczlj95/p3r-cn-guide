@@ -1,6 +1,6 @@
 {
   "chapters": [
-    {"id":"0","title":"序章","focus":"4月17日 · 影时间初临","summary":"月光设定生效的夜晚，主角与由加莉、顺平首次踏入塔尔塔罗斯。先熟悉战斗与换手机制，再完成第一次影时间探索。","pins":["m1","m2"]},
+    {"id":"0","title":"序章","focus":"4月9日 · 影时间初临","summary":"宿舍遇袭的夜晚，主角觉醒人格面具，与由加莉在屋顶击退暗影；随后昏迷一周，4月18日加入 S.E.E.S.。","pins":["m1","m2"]},
     {"id":"1","title":"第一学期 · 春","focus":"4月—6月 · 建立社群与首次满月","summary":"开学后按日历解锁社群：魔术师、战车、教皇、皇帝、隐者依次开放。5月起伊丽莎白委托更新，6月风花加入队伍，美术社开放命运社群。","pins":["m3","m4","m5","m6","m7"]},
     {"id":"2","title":"第一学期 · 夏","focus":"7月—8月 · 暑假与夏日祭","summary":"天田健入队后进入暑假。8月2日体育大赛解锁星社群，8月16日夏日祭，恋爱与女教皇社群在魅力/勇气满级后开放。","pins":["m8","m9","m10","m11"]},
     {"id":"3","title":"第二学期","focus":"9月—12月 · 满月作战与真相","summary":"9月1日开学，荒垣归队。10月至12月推进满月作战，12月31日组建Nyx歼灭队进入真结局路线。此前的限时委托与失踪者救援要优先处理。","pins":["m12","m13","m14","m15"]},
@@ -32,7 +32,7 @@
     {"id":"c21","arcana":"永劫","name":"埃癸斯","date":"1月8日","location":"2楼教室","requires":"1月8日后在教室对话","days":"周一、周三、周五、周六","steps":["1月8日开学后在教室找埃癸斯。","无需额外属性门槛，9级可发展恋爱。"],"url":"https://game8.co/games/Persona-3-Reload/archives/439868"}
   ],
   "missions": [
-    {"id":"m1","chapter":"0","title":"影时间初临","type":"主线","character":"岳羽由加莉","missable":false,"requires":[],"note":"4月17日夜晚，月光设定生效。跟随由加莉进入塔尔塔罗斯。","url":"https://www.ludo.guide/guide/persona-3-reload/april","steps":["看完序章剧情与宿舍对话。","进入塔尔塔罗斯，熟悉移动、遇敌与换手。","打到关卡终点后返回宿舍，结束影时间。"]},
+    {"id":"m1","chapter":"0","title":"影时间初临","type":"主线","character":"岳羽由加莉","missable":false,"requires":[],"note":"4月9日夜晚：宿舍遇袭，主角的俄耳甫斯觉醒，与由加莉逃往屋顶迎战。之后主角昏迷，4月10—16日无自由时间，4月17日苏醒。","url":"https://www.ludo.guide/guide/persona-3-reload/april","steps":["看完序章剧情与宿舍对话。","在屋顶触发首次战斗，用亚基把敌人打倒地。","之后进入一周昏迷，4月18日回校加入 S.E.E.S.。"]},
     {"id":"m2","chapter":"0","title":"S.E.E.S. 结成","type":"主线","character":"桐条美鹤","missable":false,"requires":["m1"],"note":"4月18日，美鹤说明影时间与暗影的真相，队伍正式组建。","url":"https://www.ludo.guide/guide/persona-3-reload/april","steps":["听完美鹤对影时间的说明。","确认全员人格面具觉醒。","夜里再次进入塔尔塔罗斯。" ]},
     {"id":"m3","chapter":"1","title":"第一次满月作战","type":"主线","character":"S.E.E.S.","missable":false,"requires":["m2"],"note":"4月下旬的满月作战。队伍第一次直面「推理之结界」中的暗影。","url":"https://www.ludo.guide/guide/persona-3-reload/april","steps":["按短信提示在满月之夜前往塔尔塔罗斯。","跟美鹤确认作战目标，进入指定楼层。","击败首领后返回，开启后续日历。" ]},
     {"id":"m4","chapter":"1","title":"加入学生会","type":"主线","character":"桐条美鹤","missable":true,"requires":["m3"],"note":"4月27日前后，被美鹤邀请加入学生会。这是皇帝与正义社群的入口。","url":"https://gl.ali213.net/html/2024-2/1317353.html","steps":["放学后回应美鹤的邀请。","到2楼学生会活动室完成入会。","之后即可开启皇帝社群。" ]},
