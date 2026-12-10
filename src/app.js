@@ -10,6 +10,7 @@ import {rankPoints, pointRules, confidantEnding, totalPoints} from './confidant-
 const $=id=>document.getElementById(id);
 const app=$('app'), detail=$('detail'), search=$('search-dialog'), input=$('q');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lv=e=>e.level==null?'等级未知':`Lv.${e.level}`;
 const paths={search:'<circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/>',book:'<path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1zM12 6v14"/>',list:'<path d="m3 6 1.6 1.7L7.5 4M10 6h11M3 12h3m4 0h11M3 18h3m4 0h11"/>',moon:'<path d="M20 15a8 8 0 0 1-11-11 8 8 0 1 0 11 11z"/>',flag:'<path d="M5 21V3q4-2 8 0t7 0v10q-3 2-7 0t-8 0"/>',pin:'<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0z"/><circle cx="12" cy="10" r="2"/>',tick:'<path d="m4 12 5 5L20 6"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',sync:'<path d="M4 9a8 8 0 0 1 14-3l2 3m0-5v5h-5M20 15a8 8 0 0 1-14 3l-2-3m0 5v-5h5"/>',mask:'<path d="M4 5h16v6a8 8 0 0 1-16 0z"/><path d="M8 10h2m4 0h2M9 14c2 1 4 1 6 0"/>',users:'<circle cx="9" cy="8" r="3.2"/><path d="M2.8 20c0-3.4 2.8-5.6 6.2-5.6s6.2 2.2 6.2 5.6"/><path d="M16.2 5.3a3.2 3.2 0 0 1 0 5.4M17.8 14.9c2.2.7 3.4 2.5 3.4 5.1"/>'};
 const icon=n=>`<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${paths[n]||''}</svg>`;
 document.querySelectorAll('[data-ico]').forEach(el=>el.innerHTML=icon(el.dataset.ico));
@@ -331,7 +332,7 @@ function personaCard(p){
   </div>`;
 }
 function compareTable(a,b){
-  const rows=[['Arcana',a.arcana,b.arcana],['等级',`Lv.${a.level}`,`Lv.${b.level}`],['起手技能',a.trait,b.trait],['习得技能',a.skills.join('、'),b.skills.join('、')],['合成',a.fusion.join(' / '),b.fusion.join(' / ')],['备注',a.note,b.note]];
+  const rows=[['Arcana',a.arcana,b.arcana],['等级',`Lv.${a.level}`,`Lv.${b.level}`],['起手技能',a.trait,b.trait],['习得技能',a.skills.join('、'),b.skills.join('、')],['合成（参考）',a.fusion.join(' / '),b.fusion.join(' / ')],['备注',a.note,b.note]];
   return `<table class="compare-table"><thead><tr><th>对比项</th><th>${esc(a.name)}</th><th>${esc(b.name)}</th></tr></thead><tbody>${rows.map(([k,x,y])=>`<tr><th>${esc(k)}</th><td>${esc(x)}</td><td>${esc(y)}</td></tr>`).join('')}</tbody></table>`;
 }
 const affTags=(list,cls)=>list?.length?list.map(x=>`<span class="aff ${cls}">${esc(x)}</span>`).join(''):'<span class="aff none">—</span>';
@@ -347,7 +348,7 @@ function enemyPage(){
     const got=defeated.has(e.id);
     const guards=[...e.resist.map(x=>['耐性',x]),...(e.nulls||[]).map(x=>['无效',x]),...(e.repel||[]).map(x=>['反射',x]),...(e.drain||[]).map(x=>['吸收',x])];
     return `<tr class="${got?'got':''}"><td><button class="row-check ${got?'on':''}" data-enemy-toggle="${esc(e.id)}" aria-label="${got?'取消击破':'标记已击破'}：${esc(e.name)}" aria-pressed="${got}">${got?'✓':''}</button></td>
-      <td><button class="enemy-name" data-enemy="${esc(e.id)}"><b>${esc(e.name)}</b><small>${esc(e.en)} · Lv.${e.level}</small></button><div class="collect-kind">${esc(e.where)}<button class="inline-link" data-enemy="${esc(e.id)}">详情 ›</button></div></td>
+      <td><button class="enemy-name" data-enemy="${esc(e.id)}"><b>${esc(e.name)}</b><small>${esc(e.en)} · ${lv(e)}</small></button><div class="collect-kind">${esc(e.where)}<button class="inline-link" data-enemy="${esc(e.id)}">详情 ›</button></div></td>
       <td><div class="aff-list">${affTags(e.weak,'weak')}</div></td>
       <td><div class="aff-list">${guards.length?guards.map(([k,v])=>`<span class="aff guard" title="${esc(k)}">${esc(v)}<i>${esc(k[0])}</i></span>`).join(''):'<span class="aff none">—</span>'}</div></td>
       <td><span class="enemy-threat">${esc(e.threat||'按机制处理')}</span></td>
@@ -380,7 +381,7 @@ function personaPage(){
   const options2=personas.map(p=>`<option value="${p.id}" ${p.id===bId?'selected':''}>${esc(p.name)} · ${esc(p.arcana)}</option>`).join('');
   const sel=(id,label,opts,cur)=>`<label class="checkline">${label}<select id="${id}" aria-label="${label}" style="background:#0c1428;border:1px solid var(--edge);border-radius:6px;padding:6px 8px;color:var(--ink)">${opts.map(([v,t])=>`<option value="${v}" ${cur===v?'selected':''}>${t}</option>`).join('')}</select></label>`;
   const tools=`<div class="collect-tools" style="margin-bottom:14px">${sel('persona-sort','排序',[['arcana','Arcana → 等级'],['level','等级从低到高'],['level-desc','等级从高到低'],['name','名称']],personaSort)}${sel('persona-tier','等级',[['all','全部等级'],['1-30','Lv.1–30'],['31-60','Lv.31–60'],['61-90','Lv.61–90'],['91+','Lv.91+']],personaTier)}${sel('persona-source','获取',[['all','全部方式'],['fusable','可合成'],['story','剧情/队伍'],['dlc','联动 DLC']],personaSource)}</div>`;
-  return `<div class="page">${title('COMPENDIUM / PERSONA','人格面具','按 Arcana、等级与获取方式查找面具，选择两体对比技能与合成配方。')}<div class="sheet">
+  return `<div class="page">${title('COMPENDIUM / PERSONA','人格面具','按 Arcana、等级与获取方式查找面具，选择两体对比技能与合成配方（配方为参考路径）。')}<div class="sheet">
     <div class="search" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px"><input id="persona-q" type="search" value="${esc(personaTerm)}" placeholder="搜索面具名、技能或起手技能…" style="flex:1;min-width:220px;background:#0c1428;border:1px solid var(--edge);border-radius:6px;padding:9px 12px"><button class="btn" data-persona-search>搜索</button></div>
     <div class="chips" style="margin-bottom:8px"><button class="chip ${!personaArcana?'on':''}" data-arcana="">全部 Arcana</button>${arcanaOrder.map(x=>`<button class="chip ${x===personaArcana?'on':''}" data-arcana="${esc(x)}">${esc(x)}</button>`).join('')}</div>
     ${tools}
@@ -579,7 +580,7 @@ function openPersona(id){
   const p=byPersona.get(id);if(!p)return;
   const owned=collected.has(id);
   detail.dataset.persona=id;
-  $('detail-inner').innerHTML=`<div class="dialog-top"><span class="section-tag">PERSONA / ${esc(p.arcana)}</span><button data-close aria-label="关闭">×</button></div><h2>${esc(p.name)}</h2><p class="dialog-info">Lv.${p.level} · ${esc(p.trait)}</p><h3 class="subhead">技能</h3><div class="chips">${p.skills.map(s=>`<span class="chip">${esc(s)}</span>`).join('')}</div><h3 class="subhead">合成配方</h3><p>${esc(p.fusion.join(' / ')||'—')}</p><p style="color:var(--muted);margin-top:10px">${esc(p.note)}</p><div class="actions"><button class="chip ${owned?'on':''}" data-persona-toggle="${esc(id)}">${owned?'✓ 已登记全书':'+ 登记已收集'}</button><button class="chip" data-set-compare="${esc(id)}">设为对比 A</button><a class="external" href="https://gamefaqs.gamespot.com/pc/453439-persona-3-reload-episode-aigis-the-answer/faqs/81117/elizabeths-requests" target="_blank" rel="noopener">合成委托清单 ↗</a></div>`;
+  $('detail-inner').innerHTML=`<div class="dialog-top"><span class="section-tag">PERSONA / ${esc(p.arcana)}</span><button data-close aria-label="关闭">×</button></div><h2>${esc(p.name)}</h2><p class="dialog-info">Lv.${p.level} · ${esc(p.trait)}</p><h3 class="subhead">技能</h3><div class="chips">${p.skills.map(s=>`<span class="chip">${esc(s)}</span>`).join('')}</div><h3 class="subhead">合成配方（参考）</h3><p>${esc(p.fusion.join(' / ')||'—')}</p><p style="color:var(--muted);font-size:.86em;margin-top:6px">配方为常见合成路径之一；同名素材与 DLC / 剧情面具以游戏内天鹅绒房间为准。</p><p style="color:var(--muted);margin-top:10px">${esc(p.note)}</p><div class="actions"><button class="chip ${owned?'on':''}" data-persona-toggle="${esc(id)}">${owned?'✓ 已登记全书':'+ 登记已收集'}</button><button class="chip" data-set-compare="${esc(id)}">设为对比 A</button><a class="external" href="https://gamefaqs.gamespot.com/pc/453439-persona-3-reload-episode-aigis-the-answer/faqs/81117/elizabeths-requests" target="_blank" rel="noopener">合成委托清单 ↗</a></div>`;
   if(!detail.open)detail.showModal();detail.scrollTop=0;
 }
 function openEnemy(id){
@@ -591,7 +592,7 @@ function openEnemy(id){
   const dayLinks=(e.scheduleDates||[]).map(date=>`<button class="chip" data-go-day="${esc(date)}">${esc(date)} 日程 ›</button>`).join('');
   const [sourceLabel,sourceUrl]=enemySources(e);
   detail.dataset.enemy=id;
-  $('detail-inner').innerHTML=`<div class="dialog-top"><span class="section-tag">SHADOW / ${esc(group?.name||'重点敌人')}</span><button data-close aria-label="关闭">×</button></div><h2>${esc(e.name)}</h2><p class="dialog-info">${esc(e.en)} · Lv.${e.level} · ${esc(e.where)}</p>
+  $('detail-inner').innerHTML=`<div class="dialog-top"><span class="section-tag">SHADOW / ${esc(group?.name||'重点敌人')}</span><button data-close aria-label="关闭">×</button></div><h2>${esc(e.name)}</h2><p class="dialog-info">${esc(e.en)} · ${lv(e)} · ${esc(e.where)}</p>
     <p class="enemy-threat-line"><b>要留意：</b>${esc(e.threat||'按机制处理')}</p>
     <h3 class="subhead">属性与抗性</h3><div class="aff-grid">${affs}</div>
     <h3 class="subhead">弱点打法</h3>${stepsList(e.tactics||[])}
