@@ -77,7 +77,7 @@ npm ci && npm start
 ## 授权
 
 - **代码**：`build.mjs`、`server.mjs`、`start-local.mjs`、`tools/` 及 `src/*.js` 中的逻辑部分采用 [MIT](LICENSE)，可自由使用、修改、分发，保留版权声明即可。
-- **攻略内容与数据**：`src/` 下的日程、社群、委托、面具、暗影等数据采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh)，转载需署名并注明来源链接，不得用于商业用途。
+- **攻略内容与数据**：日程、社群、委托、面具和暗影等内容参考多个公开来源整理。各来源的许可条件可能不同，本站未为攻略内容和数据统一授予二次分发许可。引用或转载时，请查看对应来源的许可和署名要求。
 - **游戏素材**：`src/hero-banner.jpg`、`src/cover-sheet.jpg` 等画面、立绘与商标版权归 Atlus / SEGA 所有，不在上述授权范围内。
 
 ## 声明
