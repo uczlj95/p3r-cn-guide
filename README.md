@@ -15,10 +15,12 @@
 macOS / Linux：
 
 ```sh
-npm ci && npm run build && npm start
+npm ci && npm start
 ```
 
 ## 手机或其他电脑通过 WLAN 访问
+
+默认只允许本机访问。需要局域网访问时，在 PowerShell 中先运行 `$env:GUIDE_LAN = '1'`，再在同一窗口运行 `npm start` 或 `.\启动攻略站.cmd`。
 
 适用于连接**同一路由器 / 同一局域网**的设备。网站和进度数据库仍运行在原来的电脑上，其他设备直接共享该电脑里的进度，不需要分别安装 Node.js。
 

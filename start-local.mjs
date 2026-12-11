@@ -8,15 +8,22 @@ process.chdir(root);
 process.env.GUIDE_LOCAL_WORK ||= path.join(root,'.local');
 process.env.GUIDE_PREVIEW_DB ||= path.join(root,'.local','preview-data','progress.sqlite');
 
+const host=process.env.GUIDE_LAN==='1'?'0.0.0.0':'127.0.0.1';
+
 async function available(port){
   const probe=net.createServer();
-  return new Promise(resolve=>{
-    probe.once('error',()=>resolve(false));
-    probe.listen(port,'127.0.0.1',()=>probe.close(()=>resolve(true)));
+  return new Promise((resolve,reject)=>{
+    probe.once('error',error=>{
+      if(error.code==='EADDRINUSE'||error.code==='EACCES')resolve(false);
+      else reject(error);
+    });
+    probe.listen(port,host,()=>probe.close(()=>resolve(true)));
   });
 }
 let port=Number(process.env.PORT||4288);
-while(!(await available(port)))port++;
+if(!Number.isInteger(port)||port<1||port>65535)throw new Error('PORT must be an integer between 1 and 65535');
+while(port<=65535&&!(await available(port)))port++;
+if(port>65535)throw new Error('No available port');
 process.env.PORT=String(port);
 await import('./server.mjs');
 

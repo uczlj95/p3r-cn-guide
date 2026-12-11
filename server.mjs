@@ -1,21 +1,19 @@
 import {catalog} from './tools/catalog.mjs';
 import {previewDB} from './tools/preview-db.mjs';
 import http from 'node:http';
-import {access} from 'node:fs/promises';
 import {once} from 'node:events';
 import {spawn} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 
 process.chdir(fileURLToPath(new URL('.',import.meta.url)));
-try { await access('dist/server/index.js'); } catch {
-  const build=spawn(process.execPath,['build.mjs'],{stdio:'inherit'});
-  const [code]=await once(build,'exit');
-  if(code!==0)process.exit(code);
-}
+const build=spawn(process.execPath,['build.mjs'],{stdio:'inherit'});
+const [code]=await once(build,'exit');
+if(code!==0)process.exit(code??1);
 const {default:worker}=await import('./dist/server/index.js');
 const port=Number(process.env.PORT||4288);
 
-http.createServer(async(req,res)=>{
+const host=process.env.GUIDE_LAN==='1'?'0.0.0.0':'127.0.0.1';
+const server=http.createServer(async(req,res)=>{
   try {
     if(req.method==='GET'&&req.url==='/api/local-catalog'){
       res.setHeader('Content-Type','application/json; charset=utf-8');
@@ -50,5 +48,7 @@ http.createServer(async(req,res)=>{
   } catch {
     res.writeHead(500);res.end('Request failed');
   }
-// }).listen(port,'127.0.0.1',()=>console.log('http://127.0.0.1:'+port));
-}).listen(port,'0.0.0.0',()=>console.log('http://0.0.0.0:'+port));  //兼容局域网访问
+});
+server.listen(port,host);
+await once(server,'listening');
+console.log('http://'+host+':'+server.address().port);

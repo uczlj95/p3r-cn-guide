@@ -11,11 +11,8 @@ if not exist "node_modules\html2canvas\dist\html2canvas.min.js" (
   if errorlevel 1 goto install_failed
 )
 
-call npm.cmd run build
-if errorlevel 1 goto build_failed
-
 node start-local.mjs
-if errorlevel 1 pause
+if errorlevel 1 goto start_failed
 popd
 exit /b 0
 
@@ -31,8 +28,8 @@ pause
 popd
 exit /b 1
 
-:build_failed
-echo 构建失败，请把上面的报错信息反馈到仓库 Issue。
+:start_failed
+echo 启动失败，请把上面的报错信息反馈到仓库 Issue。
 pause
 popd
 exit /b 1

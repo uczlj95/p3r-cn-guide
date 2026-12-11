@@ -91,7 +91,7 @@ drizzle/               建表 SQL
                     └─ 其他                  → worker.fetch → 内存资源表 / 上游采集
 ```
 
-- `server.mjs` 启动前若没有 `dist/server/index.js`，会先跑一次构建。
+- `server.mjs` 每次启动都会重新生成 `dist/server/index.js`。默认仅监听 `127.0.0.1`，设置 `GUIDE_LAN=1` 后监听 `0.0.0.0` 并共享本机进度。
 - `/api/progress` 额外做访问防护：接受 `localhost`、`127.0.0.1` 及 RFC 1918 私有局域网 IPv4 地址的同源请求，要求使用实际服务端口；POST 校验 `Origin`，请求体上限 50 KB。
 - 其余接口和静态资源全部交给构建产物处理。
 
@@ -109,10 +109,10 @@ drizzle/               建表 SQL
 ```sh
 npm ci          # 安装依赖
 npm run build   # 构建 dist/server/index.js
-npm start       # 构建（如缺失）+ 启动本地服务
+npm start       # 重新构建并启动本地服务
 ```
 
-**改了 `src/` 下的任何文件，必须重新 `npm run build` 并重启服务**，因为资源与数据在构建时已被写进产物。`tools/catalog.mjs` 是 `server.mjs` 直接 import 的，改它只需重启、不用构建。
+改了 `src/` 后重启服务即可触发构建，更新打包的资源与数据。`tools/catalog.mjs` 是 `server.mjs` 直接 import 的，改它只需重启、不用构建。
 
 ---
 

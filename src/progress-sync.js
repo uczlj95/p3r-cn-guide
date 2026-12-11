@@ -75,11 +75,13 @@ export function createProgressSync(onUpdate,allowed){
         }
         const edits=pending(),known=new Set(edits.map(r=>r.item));
         const batch=[...initial.filter(x=>!known.has(x.item)),...edits];
-        if(batch.length){
+        // Keep each request below the API's item and body limits.
+        for(let offset=0;offset<batch.length;offset+=100){
           response=await fetch('/api/progress',{method:'POST',headers:{'Content-Type':'application/json'},
-            body:JSON.stringify({account,marks:batch}),signal:AbortSignal.timeout(12000)});
+            body:JSON.stringify({account,marks:batch.slice(offset,offset+100)}),signal:AbortSignal.timeout(12000)});
           if(!response.ok)throw Error();
           data=await response.json();
+          if(data.account!==account)throw Error();
         }
         if(data.account!==account)throw Error();
         localStorage.setItem(key('rows'),JSON.stringify(data.marks));
