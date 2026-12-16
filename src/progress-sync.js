@@ -9,7 +9,7 @@ function uuid(){
 }
 
 export function createProgressSync(onUpdate,allowed){
-  const legacy={mission:'p3r-shadow-progress-v1',guide:'p3r-play-checks-v1',request:'p3r-request-checks-v1',day:'p3r-day-checks-v1',persona:'p3r-persona-checks-v1',enemy:'p3r-enemy-checks-v1'};
+  const legacy={confidant:'p3r-confidant-checks-v1',mission:'p3r-shadow-progress-v1',guide:'p3r-play-checks-v1',request:'p3r-request-checks-v1',day:'p3r-day-checks-v1',persona:'p3r-persona-checks-v1',enemy:'p3r-enemy-checks-v1'};
   const prefix='p3r-sync-v2:';
   let account='',message='正在检查云端进度…',signedOut=false,working=false,again=false;
   function saved(k,fallback){try{return JSON.parse(localStorage.getItem(k))??fallback}catch{return fallback}}

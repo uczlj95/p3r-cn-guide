@@ -42,7 +42,7 @@ const legacyPersonaIds=['raven','marionette','yukiko','satomi','aigis_p'];
 const allowed=new Set([...missions.map(m=>'mission/'+m.id),...confidants.map(c=>'confidant/'+c.id),...topics.flatMap(t=>t.articles.map(a=>'guide/'+a.id)),...requests.map(r=>'request/'+r.num),...planDays.map(d=>'day/'+d.keyId),...personas.map(p=>'persona/'+p.id),...legacyPersonaIds.map(id=>'persona/'+id),...enemies.map(e=>'enemy/'+e.id)]);
 const progress=createProgressSync(()=>{
   done=readDone();collected=progress.read('persona');defeated=progress.read('enemy');
-  const view=JSON.stringify([[...done].sort(),[...progress.read('guide')].sort(),[...progress.read('confidant')].sort(),[...collected].sort(),progress.status().message,route().tab]);
+  const view=JSON.stringify([[...done].sort(),[...progress.read('guide')].sort(),[...progress.read('confidant')].sort(),[...collected].sort(),[...defeated].sort(),[...progress.read('request')].sort(),[...progress.read('day')].sort(),progress.status().message,route().tab]);
   if(view===lastProgressView)return;
   lastProgressView=view;
   if(!search.open)render();
@@ -159,8 +159,8 @@ function playPage(id){
   return `<div class="page">${title('GUIDE / CHECKLISTS','分类清单','按想做的事找攻略，勾选后可在「我的进度」查看同步状态。')}<div class="workspace">${sideNav(nav,topic.id,'lists')}<section class="sheet"><header class="chapter-brief"><small>已完成 ${topic.articles.filter(a=>checks.has(a.id)).length} / ${topic.articles.length}</small><h2>${esc(topic.name)}</h2><p>${esc(topic.intro)}</p>${topic.id==='social'?'<div class="chips"><a class="chip" href="#confidants">社群总览 · 好感需求与选项 ›</a></div>':''}</header>${cards}</section></div></div>`;
 }
 
-function requestRow(r){
-  const key=String(r.num),marked=progress.read('request').has(key);
+function requestRow(r,marked){
+  const key=String(r.num);
   const chap=chapters.find(c=>c.id===r.chapter);
   return `<div class="mission"><button class="check ${marked?'done':''}" data-req-toggle="${key}" aria-pressed="${marked}" aria-label="${marked?'取消完成':'标记完成'}：委托${r.num} ${esc(r.title)}">${marked?icon('tick'):''}</button><button class="mission-content" data-request="${key}"><strong>${String(r.num).padStart(3,'0')} · ${esc(r.title)}</strong>${r.deadline?'<span class="badge risk">限时</span>':''}<p class="req-line"><span class="req-unlock">${esc(r.unlock)}</span><span class="req-reward">→ 奖励 ${esc(r.reward)}</span></p>${requestChapter==='全部'&&chap?`<div class="hint">${esc(chap.title)}</div>`:''}</button></div>`;
 }
@@ -181,7 +181,7 @@ function requestsPage(){
     <header class="chapter-brief"><small>已完成 ${marked.size} / ${requests.length}</small><h2>${esc(requestChapter==='全部'?'全部委托':(chapters.find(c=>c.id===requestChapter)?.title||requestChapter))}</h2><p>按编号、奖励、解锁条件或完成方法搜索；限时委托请优先处理。</p></header>
     <div class="search" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px"><input id="request-q" type="search" value="${esc(requestTerm)}" placeholder="搜索编号、名称、奖励或方法…" style="flex:1;min-width:220px;background:#0c1428;border:1px solid var(--edge);border-radius:6px;padding:9px 12px"><button class="btn" data-request-search>搜索</button></div>
     <div class="listbar"><div class="filters"><button class="filter ${!requestLimited?'on':''}" data-req-limited="off" aria-pressed="${!requestLimited}">全部时限</button><button class="filter ${requestLimited?'on':''}" data-req-limited="on" aria-pressed="${requestLimited}">只看限时</button><button class="filter ${requestHideDone?'on':''}" data-req-undone aria-pressed="${requestHideDone}">只看未完成</button></div></div>
-    ${rows.map(requestRow).join('')||empty('没有符合条件的委托，试试更短的关键词。')}
+    ${rows.map(r=>requestRow(r,marked.has(String(r.num)))).join('')||empty('没有符合条件的委托，试试更短的关键词。')}
   </section></div></div>`;
 }
 function openRequest(num){
@@ -195,6 +195,28 @@ function openRequest(num){
 }
 const planTagList=Array.isArray(planData.tags)?planData.tags:['剧情','社群','爬塔','限时','委托','考试'];
 const weakText=e=>e.weak?.length?e.weak.join('/'):'无属性弱点';
+const enemyFloor=e=>{
+  const range=e.where.match(/(\d+—\d+F)/);
+  if(range)return range[1];
+  const floor=e.where.match(/(\d+F)/);
+  if(floor)return floor[1];
+  const date=e.where.match(/^(\d+)月(\d+)日/);
+  if(date)return `${date[1]}/${date[2]}`;
+  if(/任意层|停留/.test(e.where))return '任意层';
+  return '—';
+};
+const enemySortKey=e=>{
+  const date=e.where.match(/^(\d+)月(\d+)日/);
+  if(date){
+    const m=+date[1],d=+date[2];
+    return [0,(m>=4?m:m+12)*40+d];
+  }
+  const range=e.where.match(/(\d+)—(\d+)F/);
+  if(range)return [1,+range[1]];
+  const floor=e.where.match(/(\d+)F/);
+  if(floor)return [1,+floor[1]];
+  return [2,9999];
+};
 function enemyLinksForDay(d){
   const list=enemiesByDate.get(d.d)||[];
   if(!list.length)return '';
@@ -292,8 +314,7 @@ function batchPlan(action){
     render();
   }catch{note('浏览器未能保存进度')}
 }
-function planRow(d){
-  const marked=progress.read('day').has(d.keyId);
+function planRow(d,marked){
   const dayItems=(d.day||[]).map(s=>`<li>${esc(s)}</li>`).join('');
   const nightItems=(d.evening||[]).map(s=>`<li>${esc(s)}</li>`).join('');
   return `<article class="plan-row ${d.key?'key':''} ${marked?'done':''}" data-day="${esc(d.d)}">
@@ -321,7 +342,7 @@ function planPage(){
     <div class="listbar"><div class="filters"><button class="filter ${planTag==='全部'?'on':''}" data-plan-tag="全部">全部事项</button>${planTagList.map(t=>`<button class="filter ${planTag===t?'on':''}" data-plan-tag="${esc(t)}">${esc(t)}</button>`).join('')}<button class="filter ${planKeyOnly?'on':''}" data-plan-key aria-pressed="${planKeyOnly}">只看关键</button><button class="filter ${planHideDone?'on':''}" data-plan-undone aria-pressed="${planHideDone}">只看未完成</button></div></div>
     <div class="plan-batch"><span class="plan-label">批量勾选</span><button class="chip" data-plan-batch="check" ${unchecked?'':'disabled'}>勾选当前 ${unchecked} 天</button><button class="chip" data-plan-batch="uncheck" ${checked?'':'disabled'}>取消当前 ${checked} 天</button><button class="chip" data-plan-batch="invert" ${rows.length?'':'disabled'}>反选当前</button><button class="chip" data-plan-batch="key" ${keyTotal?'':'disabled'}>勾选全部关键日（${keyTotal}）</button><small>先按月份 / 标签 / 搜索筛选，再批量处理；按住 Shift 点击勾选框可连续勾选一段。</small></div>
     <div class="plan-summary">${esc(planData.source||'')}${planData.crossCheck?` · <a class="external" href="${esc(planData.crossCheck)}" target="_blank" rel="noopener">查看出处 ↗</a>`:''} · 对话选项：${dialogueSources.map(([label,url])=>`<a class="external" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`).join(' · ')}</div>
-    ${rows.map(planRow).join('')||empty('没有符合条件的日程，试试更短的关键词或切换月份。')}
+    ${rows.map(d=>planRow(d,marked.has(d.keyId))).join('')||empty('没有符合条件的日程，试试更短的关键词或切换月份。')}
   </section></div></div>`;
 }
 function personaCard(p){
@@ -338,17 +359,21 @@ function compareTable(a,b){
 const affTags=(list,cls)=>list?.length?list.map(x=>`<span class="aff ${cls}">${esc(x)}</span>`).join(''):'<span class="aff none">—</span>';
 function enemyPage(){
   const q=enemyTerm.trim().toLowerCase();
+  // 与委托、每日安排一致：每次重绘都直接读最新进度，避免读到过期快照。
+  const beaten=progress.read('enemy');
   let rows=enemies.filter(e=>(enemyGroup==='全部'||e.group===enemyGroup)&&(!enemyWeak||(enemyWeak==='无'?!e.weak.length:e.weak?.includes(enemyWeak)))&&(!q||[e.name,e.en,e.where,e.threat,e.tactics?.join(' '),...e.weak,...e.resist,...(e.nulls||[]),...(e.repel||[]),...(e.drain||[])].join(' ').toLowerCase().includes(q)));
-  if(enemyHideDone)rows=rows.filter(e=>!defeated.has(e.id));
-  const total=enemies.length,doneCount=enemies.filter(e=>defeated.has(e.id)).length;
+  if(enemyHideDone)rows=rows.filter(e=>!beaten.has(e.id));
+  rows.sort((a,b)=>{const x=enemySortKey(a),y=enemySortKey(b);return x[0]-y[0]||x[1]-y[1]||a.name.localeCompare(b.name,'zh')});
+  const total=enemies.length,doneCount=enemies.filter(e=>beaten.has(e.id)).length;
   const nav=[['全部','全部暗影',total],...enemyGroups.map(g=>[g.id,g.name,enemies.filter(e=>e.group===g.id).length])];
   const weakList=[...elementOrder,'斩击','打击','贯通'].map(x=>[x,x+'弱点']);
   const weakChips=[['','全部弱点'],...weakList,['无','无弱点']].map(([v,label])=>`<button class="chip ${v===enemyWeak?'on':''}" data-enemy-weak="${esc(v)}" aria-pressed="${v===enemyWeak}">${esc(label)}</button>`).join('');
-  const table=rows.length?`<div class="collect-scroll"><table class="collect-table enemy-table"><thead><tr><th>击破</th><th>暗影 / 出处</th><th>弱点</th><th>抗性 / 无效</th><th>要留意</th><th>打法速查</th></tr></thead><tbody>${rows.map(e=>{
-    const got=defeated.has(e.id);
+  const table=rows.length?`<div class="collect-scroll"><table class="collect-table enemy-table"><thead><tr><th>击破</th><th>楼层 / 日期</th><th>暗影 / 出处</th><th>弱点</th><th>抗性 / 无效</th><th>要留意</th><th>打法速查</th></tr></thead><tbody>${rows.map(e=>{
+    const got=beaten.has(e.id);
     const guards=[...e.resist.map(x=>['耐性',x]),...(e.nulls||[]).map(x=>['无效',x]),...(e.repel||[]).map(x=>['反射',x]),...(e.drain||[]).map(x=>['吸收',x])];
     return `<tr class="${got?'got':''}"><td><button class="row-check ${got?'on':''}" data-enemy-toggle="${esc(e.id)}" aria-label="${got?'取消击破':'标记已击破'}：${esc(e.name)}" aria-pressed="${got}">${got?'✓':''}</button></td>
-      <td><button class="enemy-name" data-enemy="${esc(e.id)}"><b>${esc(e.name)}</b><small>${esc(e.en)} · ${lv(e)}</small></button><div class="collect-kind">${esc(e.where)}<button class="inline-link" data-enemy="${esc(e.id)}">详情 ›</button></div></td>
+      <td class="enemy-floor">${esc(enemyFloor(e))}</td>
+      <td><button class="enemy-name" data-enemy="${esc(e.id)}"><b>${esc(e.name)}</b><small>${esc(e.en)} · ${lv(e)}</small></button><div class="collect-kind"><span class="enemy-where">${esc(e.where)}</span><button class="inline-link" data-enemy="${esc(e.id)}">详情 ›</button></div></td>
       <td><div class="aff-list">${affTags(e.weak,'weak')}</div></td>
       <td><div class="aff-list">${guards.length?guards.map(([k,v])=>`<span class="aff guard" title="${esc(k)}">${esc(v)}<i>${esc(k[0])}</i></span>`).join(''):'<span class="aff none">—</span>'}</div></td>
       <td><span class="enemy-threat">${esc(e.threat||'按机制处理')}</span></td>
@@ -356,7 +381,7 @@ function enemyPage(){
   }).join('')}</tbody></table></div>`:empty('没有匹配的暗影，换个弱点或更短的关键词试试。');
   const group=enemyGroups.find(g=>g.id===enemyGroup);
   return `<div class="page">${title('SHADOW COMPENDIUM','暗影图鉴',`按弱点、抗性与打法速查 ${total} 个重点暗影；每日安排里的满月与守卫 BOSS 可直接跳到这里。`)}
-  <div class="compendium"><div class="com-head"><div><div class="section-tag">WEAKNESS / FIELD GUIDE</div><h3>弱点与打法速查</h3></div><span class="progress-count">${doneCount} / ${total}</span></div><div class="track"><div style="width:${total?100*doneCount/total:0}%"></div></div><small>勾选「击破」会保存进度；属性按火 / 冰 / 电 / 风 / 光 / 暗显示，物理单独列出。</small></div>
+  <div class="compendium"><div class="com-head"><div><div class="section-tag">WEAKNESS / FIELD GUIDE</div><h3>弱点与打法速查</h3></div><span class="progress-count">${doneCount} / ${total}</span></div><div class="track"><div style="width:${total?100*doneCount/total:0}%"></div></div><small>勾选「击破」会保存进度；列表按楼层 / 日期排序，属性按火 / 冰 / 电 / 风 / 光 / 暗显示，物理单独列出。</small></div>
   <div class="workspace">${sideNav(nav,enemyGroup,'enemies')}<section class="sheet">
     <header class="chapter-brief"><small>${esc(group?group.name:'全部暗影')} · ${rows.length} 条</small><h2>${esc(group?group.name:'先看弱点，再决定谁上场')}</h2><p>${esc(group?group.desc:'点任意暗影查看完整属性、打法与对应日程；覆盖满月 BOSS、守卫、蒙纳多强敌与金手 / 精英怪。')}</p></header>
     <div class="chips" role="group" aria-label="按弱点筛选">${weakChips}</div>
@@ -586,7 +611,7 @@ function openPersona(id){
 function openEnemy(id){
   const e=byEnemy.get(id);if(!e)return;
   if(search.open)search.close();
-  const got=defeated.has(id),group=enemyGroups.find(g=>g.id===e.group);
+  const got=progress.read('enemy').has(id),group=enemyGroups.find(g=>g.id===e.group);
   const guardRows=[['弱点',e.weak,'weak'],['耐性',e.resist,'guard'],['无效',e.nulls,'guard'],['反射',e.repel,'guard'],['吸收',e.drain,'guard']];
   const affs=guardRows.map(([label,list,cls])=>`<div class="aff-row"><span>${label}</span><div class="aff-list">${affTags(list,cls)}</div></div>`).join('');
   const dayLinks=(e.scheduleDates||[]).map(date=>`<button class="chip" data-go-day="${esc(date)}">${esc(date)} 日程 ›</button>`).join('');
@@ -635,8 +660,7 @@ function toggleDay(keyId,shift=false){
 }
 function toggleEnemy(id){
   if(!byEnemy.has(id))return;
-  const marked=progress.read('enemy');
-  const next=!marked.has(id);
+  const next=!progress.read('enemy').has(id);
   try{progress.mark('enemy',id,next)}catch{note('浏览器未能保存进度')}
   render();if(detail.open&&detail.dataset.enemy===id)openEnemy(id);
 }
@@ -761,7 +785,7 @@ document.addEventListener('click',e=>{
   if('confToggle' in d){
     const marked=progress.read('confidant').has(d.confToggle),next=!marked;
     try{progress.mark('confidant',d.confToggle,next);note(next?'已标记解锁':'已取消解锁标记')}catch{note('浏览器未能保存')}
-    if(detail.open)openConfidant(d.confToggle);else if(route().tab==='confidants')render();
+    render();if(detail.open)openConfidant(d.confToggle);
     return;
   }
   if(d.playCheck){

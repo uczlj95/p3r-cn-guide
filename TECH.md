@@ -127,7 +127,7 @@ npm start       # 重新构建并启动本地服务
 | 伊丽莎白委托 | `src/requests.json` | 101 条 |
 | 每日安排 | `src/daily-plan.json` | 260 天 / 56 关键节点 |
 | 人格面具与合成 | `src/persona-data.js` | 213 体（170 配方 / 21 联动 DLC / 19 剧情队伍 / 3 通用占位；同名条目按 Arcana 区分；完整习得技能 5—9 条，起手技能取首技能）；生成链 `tools/persona-gen/` 可重建 |
-| 暗影弱点与打法 | `src/enemy-data.js` | 51 条（BOSS/守卫/蒙纳多/精英） |
+| 暗影弱点与打法 | `src/enemy-data.js` | 89 条（BOSS/守卫/蒙纳多/精英） |
 | 社群对话选项 | `src/dialogue-options.js` | 22 Arcana × RANK 1–10 |
 | 社群好感点数 | `src/confidant-points.js` | 22 Arcana 逐级所需点数 / 每轮最佳好感 / 结局影响 |
 | 攻略快讯快照 | `src/feed.json` | 采集结果 |
@@ -264,7 +264,7 @@ WHERE excluded.stamp > progress_marks.stamp
 浏览器侧直连、不经过上述接口的：
 
 - **视频封面**：`video-feed.json` 中约 30 条封面指向 `i0/i1/i2.hdslb.com`，断网时封面缺失，标题、UP 主、播放量照常显示。
-- **站外出处链接**：`missions.json` 64 条、`enemy-data.js` 16 条、`play-guides.js` 10 条、`social.json` 10 条、`requests.json` 2 条，点击时才请求外站。
+- **站外出处链接**：`missions.json` 64 条、`enemy-data.js` 19 条、`play-guides.js` 10 条、`social.json` 10 条、`requests.json` 2 条，点击时才请求外站。
 - **数据目录页**：`data-directory.html` 的「全网搜索」按钮直接调 `/api/web-search`，与主站搜索共用同一降级链。
 
 开发工具里会联网的只有 `tools/refresh-video-snapshot.mjs`（手动采集 B 站快照，9s 超时），不参与运行；`tools/transcribe-video.mjs` 走本机 ffmpeg / Whisper，不需要网络。
