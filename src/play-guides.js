@@ -18,9 +18,9 @@ export const topics = [
     {id:"exam",title:"期末考试前，课堂问题答案要不要背？",steps:["课堂答对直接加学力，考试前一周集中刷题比临时抱佛脚有效。","学力6级是女皇社群（11月21日）的硬性前置，错过窗口要等二周目。","保健室补习在9月1日后开放，可作为补充手段。"],refs:["romance","ludoAug"]}
   ]},
   {id:"social",name:"社群解锁",intro:"23条社群线，按 Arcana 逐条核对前置与出现日期。",articles:[
-    {id:"unlock-chain",title:"哪些社群有前置链？先升哪条？",steps:["战车RANK2 → 力量（西胁结子）；力量RANK4 → 塔（睦达）。","皇帝开启 → 正义（伏见千早）；教皇RANK3 → 节制（贝贝）。","隐者RANK4 → 恶魔（田中社长）；魔术师RANK4 → 月亮（美食大王）；倒吊人RANK3 → 太阳（神木秋成）。"],refs:["socialAll","socialGamersky"],mission:"m4"},
+    {id:"unlock-chain",title:"哪些社群有前置链？先升哪条？",steps:["战车RANK2 → 力量（西胁结子）；力量RANK4 → 塔（睦达）。","皇帝开启 → 正义（伏见千寻）；教皇RANK3 → 节制（贝贝）。","隐者RANK4 → 恶魔（田中社长）；魔术师RANK4 → 月亮（美食大王）；倒吊人RANK3 → 太阳（神木秋成）。"],refs:["socialAll","socialGamersky"],mission:"m4"},
     {id:"gate-dates",title:"有固定开放日期的社群有哪些？",steps:["女皇桐条美鹤：11月21日后，学力6级。恋爱岳羽由加莉：7月25日后，魅力6级。","命运平贺庆介：6月17日后加入美术社；永劫埃癸斯：1月8日后。","审判Nyx歼灭队：12月31日进入真结局路线后自动升级。"],refs:["socialIGN","romance"],mission:"m16"},
-    {id:"romance",title:"想走恋爱线，RANK9 该怎么选？",steps:["可恋爱对象：由加莉、风花、美鹤、千早、结子、埃癸斯，共6人。","在RANK9的特殊事件里选择表白即可建立关系；选「好朋友」则停在普通结局。","携带同 Arcana 的面具可提升好感加成，神社的祈福箱也能补好感。"],refs:["romance"],mission:"m10"},
+    {id:"romance",title:"想走恋爱线，RANK9 该怎么选？",steps:["可恋爱对象：由加莉、风花、美鹤、千寻、结子、埃癸斯，共6人。","千寻是例外：RANK5 就要选「是的，她恋爱了」并「牵她的手」；其余5人在RANK9的特殊事件里表白即可建立关系，选「好朋友」则停在友情结局。","携带同 Arcana 的面具可提升好感加成，神社的祈福箱也能补好感。"],refs:["romance"],mission:"m10"},
     {id:"missable-social",title:"哪些社群会永久错过？",steps:["10月120层的北村文吉救援漏掉会永久锁死教皇社群。","神木秋成只在周日白天出现，且需要倒吊人3级与红色钢笔。","美食大王需要神秘食品，塔尔塔罗斯宝箱与破坏物概率掉落，别等到最后一个月。"],refs:["ludoOct","daysEnt"],mission:"m13"}
   ]},
   {id:"tartarus",name:"塔尔塔罗斯",intro:"爬塔、区块机制、失踪者救援与神通法。",articles:[
